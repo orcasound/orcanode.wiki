@@ -1,0 +1,25 @@
+# Recent estimates of costs for hydrophones, cable, and other hardware
+
+* [Google Sheet for sharing hydrophone hardware costs](https://docs.google.com/spreadsheets/d/1yRxvllcRFqCD2XoBE96YamPgboD5sRBOzdUdtEHt2kk/edit#gid=0) (estimates and actual costs with tax/shipping/etc)
+
+# Calibration curves for Orcasound hydrophones
+
+## CRT
+[CRT-hydrophone-specs.pdf](https://github.com/orcasound/orcanode/files/8775402/CRT-hydrophone-specs.pdf)
+
+## HTI-99-HF
+![HTI-99-HF](https://user-images.githubusercontent.com/14044595/170392187-416f19ce-908b-444b-8245-11f3f2c47518.png)
+[HTI-Cal_Memo_4167.PDF](https://github.com/orcasound/orcanode/files/8775405/HTI-Cal_Memo_4167.PDF)
+
+## LabCore40
+![Labcore40-response-curve-Marla](https://user-images.githubusercontent.com/14044595/170392196-499fc589-dfcd-4b85-bb6e-0429ddb470d7.png)
+
+## Reson TC4032
+[ResonTC4032specs.pdf](https://github.com/orcasound/orcanode/files/8775404/ResonTC4032specs.pdf)
+![ResonTC4032-response-curve](https://user-images.githubusercontent.com/14044595/170392200-66abc4e4-c6dd-400c-918e-0959e1c4a08c.png)
+
+## Interocean Systems 902
+![InteroceanSystems902_4122082](https://user-images.githubusercontent.com/14044595/170392202-f55bf902-4362-441c-8f3f-8181d214de37.png)
+
+
+
