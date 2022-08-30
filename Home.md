@@ -8,6 +8,7 @@ A longer-term goal is to increase our collective listening capabilities througho
 
 <img width="376" alt="Screen Shot 2022-08-30 at 12 57 13 PM" src="https://user-images.githubusercontent.com/14044595/187531570-36c4b5da-dfc1-4fc1-ace8-f52d3a48b585.png">
 
+## USA data sources
 
 * SRKW monitoring (inland WA)
   * Three 2022 production nodes: Orcasound Lab (Haro Strait), Port Townsend, Bush Point (Whidbey Island)
@@ -26,14 +27,13 @@ A longer-term goal is to increase our collective listening capabilities througho
     * Archived audio: [AWS Open Data Registry](https://registry.opendata.aws/pacific-sound/) (AWS sponsored open data registry; near real time, latency of ~1 day)
     * [Orcasound Trello card with background, links](https://trello.com/c/5KbiUMXe)
 
+## Canadian data sources
+
 * SRKW monitoring (inland waters and outer coast, BC)
-  * Strait of Georgia Ocean Networks Canada (ONC) nodes
+  * Ocean Networks Canada (ONC) nodes (Strait of Georgia and off SW coast of Vancouver Island)
     * [ONC data portal](https://data.oceannetworks.ca/home) (version 3.0 in 2022)
     * [Ocean Networks Canada API](https://wiki.oceannetworks.ca/display/O2A/Oceans+3.0+API+Home)
     * [ONC hydrophone data search UI](https://data.oceannetworks.ca/SearchHydrophoneData)
-  * SIMRES (2 hydrophones in Boundary Pass, deployed from east Saturna Island)
-    * MP3 live stream ([SIMRES web site embed](https://simres.ca/) | (raw stream URL)[https://liveplatform.ca:8443/stream]
-    * [Trello card documenting system](https://trello.com/c/w06gkka5/101-simres-2022)
   * BC Hydrophone Network
     * CetaceaLab (Northern BC)
     * Bella Bella (Central BC)
@@ -43,8 +43,6 @@ A longer-term goal is to increase our collective listening capabilities througho
   * SIMRES (2 hydrophones in Boundary Pass, deployed from east Saturna Island)
     * MP3 live stream ([SIMRES web site embed](https://simres.ca/) | (raw stream URL)[https://liveplatform.ca:8443/stream]
     * [Trello card documenting system](https://trello.com/c/w06gkka5/101-simres-2022)
-
-
 
 
 # Software
