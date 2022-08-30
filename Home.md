@@ -1,1 +1,65 @@
-Welcome to the orcanode wiki!
+Welcome to the orcanode wiki! Here we provide some *bioacoustic context* for the open source code in this repository built by the [Orcasound community](https://www.orcasound.net/support/#hack), as well as *technical details* to support the use of our free code for passive acoustic monitoring and the deployment of low-cost hydrophones to accelerate marine conservation. For details about the ongoing development of the code and to contribute, please see the [README](https://github.com/orcasound/orcanode) and [Issues](https://github.com/orcasound/orcanode/issues).
+
+# Motivation for orcanodehttps://live.orcasound.net/
+
+The `orcanode` code was first written in 2018 to generate a live audio stream for monitoring the critical habitat of the Southern Resident Killer Whales (SRKWs) within the inland waters of Washington (USA) at three locations. Short-term goals for this repo include: using free open source tools like [ffmpeg]() as much as possible; providing data in formats like HLS and DASH that optimize playback on any combination of operating system, device, and browser in the Orcasound web app ([production site]() | [orcasite source code](https://github.com/orcasound/orcasite); utilizing low-cost cloud-based storage and operations to make reuse of our free open source code more economical. 
+
+A longer-term goal is to increase our collective listening capabilities throughout the range of the SRKWs, from Monterey Bay in California (USA) to Haida Gwaii in British Columbia (Canada) at the border with Southeast Alaska. Luckily, there is a growing suite of hydrophones (underwater microphones) deployed in this part of the northeast Pacific ocean that are capable of streaming data live or in near real time. We maintain a [shared Google map of live hydrophones in the NE Pacific](https://www.google.com/maps/d/u/0/edit?mid=1jAc74fEyRyznLXXP5Mpq3tk5daE&usp=sharing), especially across the SRKW range, as well as links to potential live or near real time data sources.
+
+<iframe src="https://www.google.com/maps/d/u/0/embed?mid=1jAc74fEyRyznLXXP5Mpq3tk5daE&ehbc=2E312F" width="640" height="480"></iframe>
+
+* SRKW monitoring (inland WA)
+  * Three 2022 production nodes: Orcasound Lab (Haro Strait), Port Townsend, Bush Point (Whidbey Island)
+  * Three 2022 development nodes: Point Robinson (Vashon Island), Sunset Bay (between Edmonds and Mukilteo, WA), and north San Juan Channel
+  * [Live streaming web app](https://live.orcasound.net/)
+  * [Data access via AWS CLI](https://github.com/orcasound/orcadata/blob/master/access.md)
+  * [AWS Open Data Registry](https://registry.opendata.aws/orcasound/)
+  * [Data access to live-streaming S3 bucket via Quilt.com](https://open.quiltdata.com/b/streaming-orcasound-net)
+
+* SRKW monitoring (outer coast, US)
+  * Oregon coast OOI/RSN nodes (maybe should make a separate wiki page?)
+    * 
+    * Add OOI/RSN node maps 
+  * MARS mooring in Monterey Bay, CA (John Ryan)
+    * Live audio: [MBARI Soundscape Listening Room](https://www.mbari.org/soundscape-listening-room/) (mp3 stream via ??)
+    * Archived audio: [AWS Open Data Registry](https://registry.opendata.aws/pacific-sound/) (AWS sponsored open data registry; near real time, latency of ~1 day)
+    * [Orcasound Trello card with background, links](https://trello.com/c/5KbiUMXe)
+
+* SRKW monitoring (inland waters and outer coast, BC)
+  * Strait of Georgia Ocean Networks Canada (ONC) nodes
+    * [ONC data portal](https://data.oceannetworks.ca/home) (version 3.0 in 2022)
+    * [Ocean Networks Canada API](https://wiki.oceannetworks.ca/display/O2A/Oceans+3.0+API+Home)
+    * [ONC hydrophone data search UI](https://data.oceannetworks.ca/SearchHydrophoneData)
+  * SIMRES (2 hydrophones in Boundary Pass, deployed from east Saturna Island)
+    * MP3 live stream ([SIMRES web site embed](https://simres.ca/) | (raw stream URL)[https://liveplatform.ca:8443/stream]
+    * [Trello card documenting system](https://trello.com/c/w06gkka5/101-simres-2022)
+  * BC Hydrophone Network
+    * CetaceaLab (Northern BC)
+    * Bella Bella (Central BC)
+    * [OrcaLab](orcalab.org) (Johnstone Strait, north end of Vancouver Island)
+      * [Live listening community room](http://www.orca-live.net/community/index.html)
+      * [Raw audio feed]() (RealPlayer-based?)
+  * SIMRES (2 hydrophones in Boundary Pass, deployed from east Saturna Island)
+    * MP3 live stream ([SIMRES web site embed](https://simres.ca/) | (raw stream URL)[https://liveplatform.ca:8443/stream]
+    * [Trello card documenting system](https://trello.com/c/w06gkka5/101-simres-2022)
+
+
+
+
+# Software
+
+## Live streaming
+
+
+## Playback of archived data
+
+
+
+# Hardware
+
+At Orcasound we strive to be open about our hardware innovations, as well as software ones. So, in this section, you can find practical information about how to add different kinds of nodes to marine bioacoustic networks. 
+
+* [Hydrophone system specs](https://github.com/orcasound/orcanode/wiki/Hydrophone-hardware-specs:-costs---calibrations): Sources and costs of hydrophones, cables, and data acquisition systems, as well as calibration curves for hydrophones we know and/or love...
+* [2018 Orcasound hardware solution](https://www.orcasound.net/2018/04/27/orcasounds-new-live-audio-solution-from-hydrophone-to-headphone-with-a-raspberry-pi-computer-and-hls-dash-streaming-software/) (blog post describing our hardware solution that's worked for >5 years)
+* [2022 low-cost hydrophone project](https://github.com/orcasound/orcanode/wiki/Low-cost-smart-hydrophone-project): insights from an innovation project funded through Experiment.com
+
