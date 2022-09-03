@@ -19,8 +19,8 @@ A longer-term goal is to increase our collective listening capabilities througho
   * [Data access to live-streaming S3 bucket via Quilt.com](https://open.quiltdata.com/b/streaming-orcasound-net)
 
 * SRKW monitoring (outer coast, US)
-  * Oregon coast OOI/RSN nodes (maybe should make a separate wiki page?)
-    * 
+  * Oregon coast OOI/RSN nodes
+    * add content here, or maybe better to make a separate wiki page?)
     * Add OOI/RSN node maps 
   * MARS mooring in Monterey Bay, CA (John Ryan)
     * Live audio: [MBARI Soundscape Listening Room](https://www.mbari.org/soundscape-listening-room/) (mp3 stream via ??)
@@ -41,7 +41,7 @@ A longer-term goal is to increase our collective listening capabilities througho
       * [Live listening community room](http://www.orca-live.net/community/index.html)
       * [Raw audio feed]() (RealPlayer-based?)
   * SIMRES (2 hydrophones in Boundary Pass, deployed from east Saturna Island)
-    * MP3 live stream ([SIMRES web site embed](https://simres.ca/) | (raw stream URL)[https://liveplatform.ca:8443/stream]
+    * MP3 live stream ([SIMRES web site embed](https://simres.ca/) | [raw stream URL](https://liveplatform.ca:8443/stream)
     * [Trello card documenting system](https://trello.com/c/w06gkka5/101-simres-2022)
 
 
