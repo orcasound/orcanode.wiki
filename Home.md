@@ -29,6 +29,8 @@ A longer-term goal is to increase our collective listening capabilities througho
 
 ## Canadian data sources
 
+In addition to distilled links and resources below, see this [Orcasound blog post with shortcuts to (near) real time hydrophones in BC, Canada](https://www.orcasound.net/2018/03/29/shortcuts-for-listening-to-the-canadian-pacific/.
+
 * SRKW monitoring (inland waters and outer coast, BC)
   * Ocean Networks Canada (ONC) nodes (Strait of Georgia and off SW coast of Vancouver Island)
     * [ONC data portal](https://data.oceannetworks.ca/home) (version 3.0 in 2022)
@@ -41,7 +43,7 @@ A longer-term goal is to increase our collective listening capabilities througho
       * [Live listening community room](http://www.orca-live.net/community/index.html)
       * [Raw audio feed]() (RealPlayer-based?)
   * SIMRES (2 hydrophones in Boundary Pass, deployed from east Saturna Island)
-    * MP3 live stream ([SIMRES web site embed](https://simres.ca/) | [raw stream URL](https://liveplatform.ca:8443/stream)
+    * MP3 live stream ([SIMRES web site embed](https://simres.ca/) | [raw stream URL](https://liveplatform.ca:8443/stream))
     * [Trello card documenting system](https://trello.com/c/w06gkka5/101-simres-2022)
 
 
@@ -54,11 +56,14 @@ A longer-term goal is to increase our collective listening capabilities througho
 
 
 
-# Hardware
+# Hardware and field deployment
 
 At Orcasound we strive to be open about our hardware innovations, as well as software ones. So, in this section, you can find practical information about how to add different kinds of nodes to marine bioacoustic networks. 
+
+## Hydrophones and data acquisition hardware
 
 * [Hydrophone system specs](https://github.com/orcasound/orcanode/wiki/Hydrophone-hardware-specs:-costs---calibrations): Sources and costs of hydrophones, cables, and data acquisition systems, as well as calibration curves for hydrophones we know and/or love...
 * [2018 Orcasound hardware solution](https://www.orcasound.net/2018/04/27/orcasounds-new-live-audio-solution-from-hydrophone-to-headphone-with-a-raspberry-pi-computer-and-hls-dash-streaming-software/) (blog post describing our hardware solution that's worked for >5 years)
 * [2022 low-cost hydrophone project](https://github.com/orcasound/orcanode/wiki/Low-cost-smart-hydrophone-project): insights from an innovation project funded through Experiment.com
 
+## Hydrophone deployment guides, tips, and tricks
