@@ -1,0 +1,36 @@
+# General trouble-shooting strategies for Orcasound nodes
+
+Last updated 10 Nov 2022
+
+1. Check to see if node is online via Dataplicity.com (requires admin access). If it's offline, then either the Raspberry Pi has lost power or its internet connection. Power issues can arise if the whole site loses power, the battery backup fails, or the power over ethernet (POE) system fails. Internet can be lost if there's a WAN outage, the local router loses power, or there's a break in the ethernet connection. Finally, if you have power and ethernet, then troubleshoot the Raspberry Pi, itself (e.g. an SD card failure that prevents the Dataplicity software from running).
+2. If you don't have admin access, there are a few ways you can assess whether audio data are making it to the Amazon S3 streaming data bucket and/or your browser:
+
+* Look at the timestamp of the `latest.txt` file in the S3 bucket for Orcasound streamed data via the Quilt file viewer:
+   * [Orcasound Lab](https://open.quiltdata.com/b/streaming-orcasound-net/tree/rpi_orcasound_lab/)
+   * [Port Townsend](https://open.quiltdata.com/b/streaming-orcasound-net/tree/rpi_port_townsend/)
+   * [Bush Point](https://open.quiltdata.com/b/streaming-orcasound-net/tree/rpi_bush_point/)
+   * [Sunset Bay](https://open.quiltdata.com/b/streaming-orcasound-net/tree/rpi_sunset_bay/)
+   * [Point Robinson](https://open.quiltdata.com/b/streaming-orcasound-net/tree/rpi_point_robinson/) (not available as of 11/2022)
+
+If it is not within 24 hours of the current time, then the node is offline, so the player may loop in your browser.
+
+* Using the relevant link above, preview the `latest.txt` file by selecting it. Then copy the Unix epoch datetime from the preview which should look like this:
+
+<img width="411" alt="Screen Shot 2022-11-10 at 3 21 43 PM" src="https://user-images.githubusercontent.com/14044595/201227430-6228374c-f4b2-4c36-848c-5cf7ad61b1a8.png">
+
+
+Then navigate to the `hls` folder for the node of interest within the streaming bucket and paste/enter the epoch datetime into the search filter. This should list the S3 object named in the `latest.txt` file which you can then select to see the latest manifest file (the one named `live.m3u8`). The UI should look something like this:
+
+<img width="440" alt="Screen Shot 2022-11-10 at 3 25 46 PM" src="https://user-images.githubusercontent.com/14044595/201227444-3c1287f4-a95b-416d-93dc-175915b35b40.png">
+
+
+The date and time for the manifest file should be less than 1-2 minutes old if the node is live streaming successfully. Here is an example from 11/10/2022 that suggests the Bush Point node is still offline and most recently succeeded in updating the manifest file about 2 days ago, on 11/8/2022:
+
+<img width="489" alt="Screen Shot 2022-11-10 at 3 26 11 PM" src="https://user-images.githubusercontent.com/14044595/201227455-eb7f7c67-0896-421e-a710-4c74ee97d9a7.png">
+
+
+
+
+
+
+
