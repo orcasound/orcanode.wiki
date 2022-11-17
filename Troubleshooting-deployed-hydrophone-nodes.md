@@ -12,6 +12,10 @@ Last updated 10 Nov 2022
    * [Sunset Bay](https://open.quiltdata.com/b/streaming-orcasound-net/tree/rpi_sunset_bay/)
    * [Point Robinson](https://open.quiltdata.com/b/streaming-orcasound-net/tree/rpi_point_robinson/) (not available as of 11/2022)
 
+It should look something like this, with the timestamp in the lower right part of your browser:
+
+<img width="1279" alt="Screen Shot 2022-11-16 at 9 44 36 AM" src="https://user-images.githubusercontent.com/14044595/202571675-ad94ce6b-c87e-4dcb-968a-3b15572942b1.png">
+
 If it is not within 24 hours of the current time, then the node is offline, so the player may loop in your browser.
 
 * Using the relevant link above, preview the `latest.txt` file by selecting it. Then copy the Unix epoch datetime from the preview which should look like this:
