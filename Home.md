@@ -66,4 +66,9 @@ At Orcasound we strive to be open about our hardware innovations, as well as sof
 * [2018 Orcasound hardware solution](https://www.orcasound.net/2018/04/27/orcasounds-new-live-audio-solution-from-hydrophone-to-headphone-with-a-raspberry-pi-computer-and-hls-dash-streaming-software/) (blog post describing our hardware solution that's worked for >5 years)
 * [2022 low-cost hydrophone project](https://github.com/orcasound/orcanode/wiki/Low-cost-smart-hydrophone-project): insights from an innovation project funded through Experiment.com
 
+### CRT SQ26-08 power via the Pisound ADC
+
+* [Pisound 6V bias power jumpers](https://community.blokas.io/t/soldering-the-5v-bias-jumpers/308/1)
+* [Joe Olson adds resistors](https://community.blokas.io/t/bias-power-at-6-0v-instead-of-5-0v-after-soldering-jumpers/544/7) to reduce voltage to <~5.0V for the SQ26-08
+
 ## Hydrophone deployment guides, tips, and tricks
