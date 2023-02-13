@@ -29,7 +29,7 @@ A longer-term goal is to increase our collective listening capabilities througho
 
 ## Canadian data sources
 
-In addition to distilled links and resources below, see this [Orcasound blog post with shortcuts to (near) real time hydrophones in BC, Canada](https://www.orcasound.net/2018/03/29/shortcuts-for-listening-to-the-canadian-pacific/.
+In addition to distilled links and resources below, see this [Orcasound blog post with shortcuts to (near) real time hydrophones in BC, Canada](https://www.orcasound.net/2018/03/29/shortcuts-for-listening-to-the-canadian-pacific/).
 
 * SRKW monitoring (inland waters and outer coast, BC)
   * Ocean Networks Canada (ONC) nodes (Strait of Georgia and off SW coast of Vancouver Island)
