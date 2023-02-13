@@ -5,7 +5,10 @@
 # Calibration curves for Orcasound hydrophones
 
 ## CRT
-[CRT-hydrophone-specs.pdf](https://github.com/orcasound/orcanode/files/8775402/CRT-hydrophone-specs.pdf)
+* [CRT-hydrophone-specs.pdf](https://github.com/orcasound/orcanode/files/8775402/CRT-hydrophone-specs.pdf) (CR1-3; C57; C305; C75; specs, not calibration curves)
+* [SQ26-08](https://www.cetaceanresearch.com/hydrophones/sq26-08-hydrophone/index.html) response curve:
+<img width="761" alt="CRT_sq26-08_cal-curve" src="https://user-images.githubusercontent.com/14044595/218561086-f04a0d11-bc73-4c28-ad67-1c6a06c4b16b.png">
+
 
 ## HTI-99-HF
 ![HTI-99-HF](https://user-images.githubusercontent.com/14044595/170392187-416f19ce-908b-444b-8245-11f3f2c47518.png)
