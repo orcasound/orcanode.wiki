@@ -24,5 +24,12 @@
 ## Interocean Systems 902
 ![InteroceanSystems902_4122082](https://user-images.githubusercontent.com/14044595/170392202-f55bf902-4362-441c-8f3f-8181d214de37.png)
 
+# Amplification / circuitry
+ 
+## CRT SQ26-08
+Digital ~2020 image of hard copy sheet from Joe that came with the SQ26-08
+<img width="682" alt="Screenshot 2023-02-18 at 1 09 14 AM" src="https://user-images.githubusercontent.com/14044595/219852167-5b3d6de3-1190-4b4c-b8e9-e11d4778a331.png">
+<img width="693" alt="Screenshot 2023-02-18 at 1 09 24 AM" src="https://user-images.githubusercontent.com/14044595/219852162-38b3c316-4751-4305-9b48-b6307cb79651.png">
+
 
 
