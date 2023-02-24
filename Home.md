@@ -1,4 +1,6 @@
-Welcome to the orcanode wiki! Here we provide some *bioacoustic context* for the open source code in this repository built by the [Orcasound community](https://www.orcasound.net/support/#hack), as well as *technical details* to support the use of our free code for passive acoustic monitoring and the deployment of low-cost hydrophones to accelerate marine conservation. For details about the ongoing development of the code and to contribute, please see the [README](https://github.com/orcasound/orcanode) and [Issues](https://github.com/orcasound/orcanode/issues).
+Welcome to the `orcanode` wiki, a subset of the [top-level Orcasound organizational wiki](https://github.com/orcasound/.github/wiki).
+
+Here we provide some *bioacoustic context* for the open source code in this repository built by the [Orcasound community](https://www.orcasound.net/support/#hack), as well as *technical details* to support the use of our free code for passive acoustic monitoring and the deployment of low-cost hydrophones to accelerate marine conservation. For details about the ongoing development of the code and to contribute, please see the [README](https://github.com/orcasound/orcanode) and [Issues](https://github.com/orcasound/orcanode/issues).
 
 # Motivation for orcanode
 
