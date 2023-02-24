@@ -28,11 +28,11 @@ A longer-term goal is to increase our collective listening capabilities througho
     * [Karan's 2022 GSoC project for Orcasound](https://gist.github.com/karan2704/1f1827728d9ad6d179dc9d09a970de8e#phase-2): increase access to OOI hydrophones
     * OOI Regional Cabled Array map:
 <img width="900" alt="Screenshot 2023-02-23 at 5 26 22 PM" src="https://user-images.githubusercontent.com/14044595/221069513-a0599c42-4de1-427b-be2e-1608fc823dfb.png">
- 
-  * MARS mooring in Monterey Bay, CA (John Ryan)
-    * Live audio: [MBARI Soundscape Listening Room](https://www.mbari.org/soundscape-listening-room/) (mp3 stream via ??)
-    * Archived audio: [AWS Open Data Registry](https://registry.opendata.aws/pacific-sound/) (AWS sponsored open data registry; near real time, latency of ~1 day)
-    * [Orcasound Trello card with background, links](https://trello.com/c/5KbiUMXe)
+  * California coast
+    * MARS mooring in Monterey Bay, CA (John Ryan)
+      * Live audio: [MBARI Soundscape Listening Room](https://www.mbari.org/soundscape-listening-room/) (mp3 stream via ??)
+      * Archived audio: [AWS Open Data Registry](https://registry.opendata.aws/pacific-sound/) (AWS sponsored open data registry; near real time, latency of ~1 day)
+      * [Orcasound Trello card with background, links](https://trello.com/c/5KbiUMXe)
 
 ## Canadian data sources
 
@@ -48,6 +48,10 @@ In addition to distilled links and resources below, see this [Orcasound blog pos
     * SIMRES (2 hydrophones in Boundary Pass, deployed from east Saturna Island)
       * MP3 live stream ([SIMRES web site embed](https://simres.ca/) | [raw stream URL](https://liveplatform.ca:8443/stream))
       * [Trello card documenting system](https://trello.com/c/w06gkka5/101-simres-2022)
+  * First Nations
+<img width="97" alt="Screenshot 2023-02-24 at 11 45 36 AM" src="https://user-images.githubusercontent.com/14044595/221276508-f2a8fff9-7704-4f7a-8681-7560a2ecfb34.png">
+
+    *  Sciences, Leadership Council,
   * Ocean Networks Canada (ONC) nodes (Strait of Georgia and off SW coast of Vancouver Island)
     * As of 2023: 3-hour delay for public per DFO request
     * [ONC data portal](https://data.oceannetworks.ca/home) (version 3.0 in 2022)
