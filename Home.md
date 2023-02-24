@@ -36,22 +36,27 @@ A longer-term goal is to increase our collective listening capabilities througho
 
 ## Canadian data sources
 
-In addition to distilled links and resources below, see this [Orcasound blog post with shortcuts to (near) real time hydrophones in BC, Canada](https://www.orcasound.net/2018/03/29/shortcuts-for-listening-to-the-canadian-pacific/).
+In addition to distilled links and resources below, see this [Orcasound blog post with shortcuts to 24/7 cabled hydrophone deployments in BC, Canada](https://www.orcasound.net/2018/03/29/shortcuts-for-listening-to-the-canadian-pacific/).
 
 * SRKW monitoring (inland waters and outer coast, BC)
-  * Ocean Networks Canada (ONC) nodes (Strait of Georgia and off SW coast of Vancouver Island)
-    * [ONC data portal](https://data.oceannetworks.ca/home) (version 3.0 in 2022)
-    * [Ocean Networks Canada API](https://wiki.oceannetworks.ca/display/O2A/Oceans+3.0+API+Home)
-    * [ONC hydrophone data search UI](https://data.oceannetworks.ca/SearchHydrophoneData)
   * [BC Hydrophone Network](https://www.bcwhales.org/bchydrophonenetwork)
     * CetaceaLab (Northern BC)
     * Bella Bella (Central BC)
     * [OrcaLab](orcalab.org) (Johnstone Strait, north end of Vancouver Island)
       * [Live listening community room](http://www.orca-live.net/community/index.html)
       * [Raw audio feed]() (RealPlayer-based?)
-  * SIMRES (2 hydrophones in Boundary Pass, deployed from east Saturna Island)
-    * MP3 live stream ([SIMRES web site embed](https://simres.ca/) | [raw stream URL](https://liveplatform.ca:8443/stream))
-    * [Trello card documenting system](https://trello.com/c/w06gkka5/101-simres-2022)
+    * SIMRES (2 hydrophones in Boundary Pass, deployed from east Saturna Island)
+      * MP3 live stream ([SIMRES web site embed](https://simres.ca/) | [raw stream URL](https://liveplatform.ca:8443/stream))
+      * [Trello card documenting system](https://trello.com/c/w06gkka5/101-simres-2022)
+  * Ocean Networks Canada (ONC) nodes (Strait of Georgia and off SW coast of Vancouver Island)
+    * As of 2023: 3-hour delay for public per DFO request
+    * [ONC data portal](https://data.oceannetworks.ca/home) (version 3.0 in 2022)
+    * [Ocean Networks Canada API](https://wiki.oceannetworks.ca/display/O2A/Oceans+3.0+API+Home)
+    * [ONC hydrophone data search UI](https://data.oceannetworks.ca/SearchHydrophoneData)
+  * DFO deployments?
+    * John Ford's place north of Nanaimo?
+    * Other 24/7 locations managed by James Pilkington?
+  * JASCO and SMRU deployments, e.g. Underwater Listening Stations?
 
 
 # Software
