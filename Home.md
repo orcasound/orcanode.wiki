@@ -80,3 +80,11 @@ At Orcasound we strive to be open about our hardware innovations, as well as sof
 * [Joe Olson adds resistors](https://community.blokas.io/t/bias-power-at-6-0v-instead-of-5-0v-after-soldering-jumpers/544/7) to reduce voltage to <~5.0V for the SQ26-08
 
 ## Hydrophone deployment guides, tips, and tricks
+
+* Paul Spong's garden hose trick
+  * Ask Paul/Dave for a photo from Johnstone Strait (including any connection to the hydrophone and deployment methods sub- and inter-tidal)
+  * Synopsis of 1st experiment at Orcasound Lab
+  * Synopsis of 1st experiment at Sunset Bay 
+* Panty hose trick for flow noise reduction
+  * Orcasound coat-hanger technique
+  * CRT 3D-printed cage
