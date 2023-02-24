@@ -10,7 +10,9 @@ A longer-term goal is to increase our collective listening capabilities througho
 
 ## USA data sources
 
-* SRKW monitoring (inland WA)
+* SRKW monitoring by Orcasound (inland WA)
+  * [Google map of extant/planned Orcasound hydrophone network nodes](https://www.google.com/maps/d/edit?hl=en&mid=1jAc74fEyRyznLXXP5Mpq3tk5daE&ll=48.10276342098504%2C-123.09325459680556&z=9); 2022 Q4 screenshot:
+<img width="683" alt="Screenshot 2023-02-23 at 5 33 07 PM" src="https://user-images.githubusercontent.com/14044595/221070450-9f925b89-3243-4d96-ac4f-1c04c9f63579.png">
   * Three 2022 production nodes: Orcasound Lab (Haro Strait), Port Townsend, Bush Point (Whidbey Island)
   * Three 2022 development nodes: Point Robinson (Vashon Island), Sunset Bay (between Edmonds and Mukilteo, WA), and north San Juan Channel
   * [Live streaming web app](https://live.orcasound.net/)
@@ -39,7 +41,7 @@ In addition to distilled links and resources below, see this [Orcasound blog pos
     * [ONC data portal](https://data.oceannetworks.ca/home) (version 3.0 in 2022)
     * [Ocean Networks Canada API](https://wiki.oceannetworks.ca/display/O2A/Oceans+3.0+API+Home)
     * [ONC hydrophone data search UI](https://data.oceannetworks.ca/SearchHydrophoneData)
-  * BC Hydrophone Network
+  * [BC Hydrophone Network](https://www.bcwhales.org/bchydrophonenetwork)
     * CetaceaLab (Northern BC)
     * Bella Bella (Central BC)
     * [OrcaLab](orcalab.org) (Johnstone Strait, north end of Vancouver Island)
