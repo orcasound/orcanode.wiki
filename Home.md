@@ -49,9 +49,8 @@ In addition to distilled links and resources below, see this [Orcasound blog pos
       * MP3 live stream ([SIMRES web site embed](https://simres.ca/) | [raw stream URL](https://liveplatform.ca:8443/stream))
       * [Trello card documenting system](https://trello.com/c/w06gkka5/101-simres-2022)
   * First Nations
-<img width="97" alt="Screenshot 2023-02-24 at 11 45 36 AM" src="https://user-images.githubusercontent.com/14044595/221276508-f2a8fff9-7704-4f7a-8681-7560a2ecfb34.png">
-
-    *  Sciences, Leadership Council,
+    * <img width="65" alt="Screenshot 2023-02-24 at 11 47 21 AM" src="https://user-images.githubusercontent.com/14044595/221276856-9eb5ab48-c0e5-47a8-8830-cb31b9006be0.png"> Sciences, Leadership Council
+    * <img width="97" alt="Screenshot 2023-02-24 at 11 45 36 AM" src="https://user-images.githubusercontent.com/14044595/221276508-f2a8fff9-7704-4f7a-8681-7560a2ecfb34.png"> Sciences, Leadership Council
   * Ocean Networks Canada (ONC) nodes (Strait of Georgia and off SW coast of Vancouver Island)
     * As of 2023: 3-hour delay for public per DFO request
     * [ONC data portal](https://data.oceannetworks.ca/home) (version 3.0 in 2022)
