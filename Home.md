@@ -4,7 +4,7 @@ Here we provide some *bioacoustic context* for the open source code in this repo
 
 # Motivation for orcanode
 
-The `orcanode` code was first written in 2018 to generate a live audio stream for monitoring the critical habitat of the Southern Resident Killer Whales (SRKWs) within the inland waters of Washington (USA) at three locations. Short-term goals for this repo include: using free open source tools like [ffmpeg]() as much as possible; providing data in formats like HLS and DASH that optimize playback on any combination of operating system, device, and browser in the Orcasound web app ([production site](https://live.orcasound.net/) | [orcasite source code](https://github.com/orcasound/orcasite)); and, utilizing low-cost cloud-based storage and operations to make reuse of our free open source code more economical. 
+The `orcanode` code was first written in 2018 to generate a live audio stream for monitoring the critical habitat of the Southern Resident Killer Whales (SRKWs) within the inland waters of Washington (USA) at three locations. Short-term goals for this repo include: using free open source tools like [ffmpeg](https://ffmpeg.org/) as much as possible; providing data in formats like HLS and DASH that optimize playback on any combination of operating system, device, and browser in the Orcasound web app ([production site](https://live.orcasound.net/) | [orcasite source code](https://github.com/orcasound/orcasite)); and, utilizing low-cost cloud-based storage and operations to make reuse of our free open source code more economical. 
 
 A longer-term goal is to increase our collective listening capabilities throughout the range of the SRKWs, from Monterey Bay in California (USA) to Haida Gwaii in British Columbia (Canada) at the border with Southeast Alaska. Luckily, there is a growing suite of hydrophones (underwater microphones) deployed in this part of the northeast Pacific ocean that are capable of streaming data live or in near real time. We maintain a [shared Google map of live hydrophones in the NE Pacific](https://www.google.com/maps/d/u/0/edit?mid=1jAc74fEyRyznLXXP5Mpq3tk5daE&usp=sharing), especially across the SRKW range, as well as links to potential live or near real time data sources.
 
@@ -15,8 +15,11 @@ A longer-term goal is to increase our collective listening capabilities througho
 * SRKW monitoring by Orcasound (inland WA)
   * [Google map of extant/planned Orcasound hydrophone network nodes](https://www.google.com/maps/d/edit?hl=en&mid=1jAc74fEyRyznLXXP5Mpq3tk5daE&ll=48.10276342098504%2C-123.09325459680556&z=9); 2022 Q4 screenshot:
 <img width="683" alt="Screenshot 2023-02-23 at 5 33 07 PM" src="https://user-images.githubusercontent.com/14044595/221070450-9f925b89-3243-4d96-ac4f-1c04c9f63579.png">
-  * Three 2022 production nodes: Orcasound Lab (Haro Strait), Port Townsend, Bush Point (Whidbey Island)
-  * Three 2022 development nodes: Point Robinson (Vashon Island), Sunset Bay (between Edmonds and Mukilteo, WA), and north San Juan Channel
+
+  * Three 2023 production nodes: 
+    * Orcasound Lab (Haro Strait), Port Townsend, Bush Point (Whidbey Island), Sunset Bay (between Edmonds and Mukilteo, WA)
+    * [Latitudes and longitudes of current nodes](https://github.com/orcasound/orcasite/wiki/Administration-guide#current-feed-table-values)
+  * Three 2023 development nodes: Point Robinson (Vashon Island), north San Juan Channel, and the MaST Center (Redondo Beach)
   * [Live streaming web app](https://live.orcasound.net/)
   * [Data access via AWS CLI](https://github.com/orcasound/orcadata/blob/master/access.md)
   * [AWS Open Data Registry](https://registry.opendata.aws/orcasound/)
