@@ -91,10 +91,44 @@ At Orcasound we strive to be open about our hardware innovations, as well as sof
 
 ## Hydrophone deployment guides, tips, and tricks
 
+### Orcasound deployment strategies
+
+## Dock-of-convenience techniques
+
+**Deployments that leverage existing structures**
+
+Examples: Port Townsend, Seattle Aquarium, Neah Bay, Bush Point, MaST Center, Sunset Bay
+
+
+## Crack-of-convenience techniques
+
+**Deployment through high-energy rocky intertidal environments**
+
+Based on ~20 years experience from Val Veirs at Orcasound Lab (and previous lessons taught at Lime Kiln by Professor Neptune during winter quarter...
+
+Examples: Orcasound Lab, Lime Kiln, North San Juan Channel
+
+
+## Trenching techniques
+
+**Deployment through sandy/gravel intertidal environments**
+
+
+## Experimental techniques
+
+**A catalog of other deployment strategies and ideas**
+
+1. Clothesline technique
+2. Buoyed solutions (link to Bainbridge project?)
+
+
+### Tips & tricks
 * Paul Spong's garden hose trick
   * Ask Paul/Dave for a photo from Johnstone Strait (including any connection to the hydrophone and deployment methods sub- and inter-tidal)
   * Synopsis of 1st experiment at Orcasound Lab
-  * Synopsis of 1st experiment at Sunset Bay 
+  * Synopsis of 1st experiment at Sunset Bay
+* Sea to Shore philosophy and approach?
+* DFO 
 * Panty hose trick for flow noise reduction
   * Orcasound coat-hanger technique
   * CRT 3D-printed cage
