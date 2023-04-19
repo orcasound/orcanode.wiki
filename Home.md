@@ -93,14 +93,14 @@ At Orcasound we strive to be open about our hardware innovations, as well as sof
 
 ### Orcasound deployment strategies
 
-## Dock-of-convenience techniques
+#### Dock-of-convenience techniques
 
 **Deployments that leverage existing structures**
 
 Examples: Port Townsend, Seattle Aquarium, Neah Bay, Bush Point, MaST Center, Sunset Bay
 
 
-## Crack-of-convenience techniques
+#### Crack-of-convenience techniques
 
 **Deployment through high-energy rocky intertidal environments**
 
@@ -109,12 +109,12 @@ Based on ~20 years experience from Val Veirs at Orcasound Lab (and previous less
 Examples: Orcasound Lab, Lime Kiln, North San Juan Channel
 
 
-## Trenching techniques
+#### Trenching techniques
 
 **Deployment through sandy/gravel intertidal environments**
 
 
-## Experimental techniques
+#### Experimental techniques
 
 **A catalog of other deployment strategies and ideas**
 
@@ -127,8 +127,8 @@ Examples: Orcasound Lab, Lime Kiln, North San Juan Channel
   * Ask Paul/Dave for a photo from Johnstone Strait (including any connection to the hydrophone and deployment methods sub- and inter-tidal)
   * Synopsis of 1st experiment at Orcasound Lab
   * Synopsis of 1st experiment at Sunset Bay
-* Sea to Shore philosophy and approach?
-* DFO 
+* Sea to Shore philosophy and approach: invest in cable that will last indefinitely! (e.g. ~$4k of cable per node, proven to last 5-10y in deep ocean)
+* DFO tactic (described by James Pilkington): (HTI?) cable within braided hose, within ~0.5cm thick [spiral chafe guard](https://needfitting.com/blog/Knowledge/which-is-the-best-way-to-protect-hydraulic-hoses-against-abrasion) (e.g. polyethelene [NEXwrap](https://echelonsupply.com/commercial/Data_Returns/detail_company.asp?prod_id=200345&id=12)), within leaded line to create
 * Panty hose trick for flow noise reduction
   * Orcasound coat-hanger technique
   * CRT 3D-printed cage
