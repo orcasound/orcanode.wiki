@@ -2,8 +2,9 @@
 
 Last updated 10 Nov 2022
 
-1. Check to see if node is online via [Dataplicity.com](https://www.dataplicity.com/app/) (requires admin access). If it's offline, then either the node computer (e.g. Raspberry Pi) has lost power or its internet connection. Power issues can arise if the whole site loses power, the battery backup fails, or the power over ethernet (POE) system fails. Internet can be lost if there's a WAN outage, the local router loses power, or there's a break in the ethernet connection. Finally, if you have power and ethernet, then troubleshoot the streaming computer itself (e.g. the Raspberry Pi could have had an SD card failure that prevents the Dataplicity software from running).
-2. If you don't have admin access, there are a few ways you can assess whether audio data are making it to the Amazon S3 streaming data bucket and/or your browser:
+1. ***If you are an Orcasound administrator***, check to see if the node is online via [Dataplicity.com](https://www.dataplicity.com/app/). If it's offline, then either the node computer (e.g. Raspberry Pi) has lost power or its internet connection. Power issues can arise if the whole site loses power, the battery backup fails, or the power over ethernet (POE) system fails. Internet can be lost if there's a WAN outage, the local router loses power, or there's a break in the ethernet connection. Finally, if you have power and ethernet, then troubleshoot the streaming computer itself (e.g. the Raspberry Pi could have had an SD card failure that prevents the Dataplicity software from running).
+
+2. ***If you don't have Dataplicity admin access***, there are a few ways you can assess whether audio data are making it to the Amazon S3 streaming data bucket and/or your browser:
 
 * Look at the timestamp of the `latest.txt` file in the S3 bucket for Orcasound streamed data via the Quilt file viewer:
    * [Orcasound Lab](https://open.quiltdata.com/b/streaming-orcasound-net/tree/rpi_orcasound_lab/)
