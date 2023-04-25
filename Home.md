@@ -20,10 +20,6 @@ A longer-term goal is to increase our collective listening capabilities througho
     * Orcasound Lab (Haro Strait), Port Townsend, Bush Point (Whidbey Island), Sunset Bay (between Edmonds and Mukilteo, WA)
     * [Latitudes and longitudes of current nodes](https://github.com/orcasound/orcasite/wiki/Administration-guide#current-feed-table-values)
   * Three 2023 development nodes: Point Robinson (Vashon Island), north San Juan Channel, and the MaST Center (Redondo Beach)
-  * [Live streaming web app](https://live.orcasound.net/)
-  * [Data access via AWS CLI](https://github.com/orcasound/orcadata/blob/master/access.md)
-  * [AWS Open Data Registry](https://registry.opendata.aws/orcasound/)
-  * [Data access to live-streaming S3 bucket via Quilt.com](https://open.quiltdata.com/b/streaming-orcasound-net)
 
 * SRKW monitoring (outer coast, US)
   * Oregon coast OOI/RSN nodes
@@ -64,15 +60,22 @@ In addition to distilled links and resources below, see this [Orcasound blog pos
   * JASCO and SMRU deployments, e.g. Underwater Listening Stations?
 
 
-# Software
+# Software and open data
 
 ## Live streaming
 
 * Low-latency "live" streaming from Orcasound hydrophones is the main purpose of the [orcanode repository](https://github.com/orcasound/orcanode)
+* [Live streaming web app](https://live.orcasound.net/)
 
 ## Playback of archived data
 
 * [orca-hls-utils](https://github.com/orcasound/orca-hls-utils) -- package for streaming live Orcasound data or archived HLS segments from a past datetime range
+
+## Open access data
+
+  * [AWS Open Data Registry](https://registry.opendata.aws/orcasound/)
+  * [Data access to live-streaming S3 bucket via Quilt.com](https://open.quiltdata.com/b/streaming-orcasound-net)
+  * [Data access via AWS CLI](https://github.com/orcasound/orcadata/blob/master/access.md)
 
 # Hardware and field deployment
 
