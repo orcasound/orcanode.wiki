@@ -64,7 +64,7 @@ In addition to distilled links and resources below, see this [Orcasound blog pos
 
 ## Live streaming
 
-* Low-latency "live" streaming from Orcasound hydrophones is the main purpose of the [orcanode repository](https://github.com/orcasound/orcanode)
+* Low-latency "live" streaming from Orcasound hydrophones is the main purpose of the [orcanode repository](https://github.com/orcasound/orcanode. The [orcanode README](https://github.com/orcasound/orcanode/blob/master/README.md) has info about our architecture, adding a node, and running tests locally and in the [dev.orcasound.net subdomain](https://github.com/orcasound/orcanode/blob/master/README.md#running-an-end-to-end-test); the [orcanode wiki](https://github.com/orcasound/orcanode/wiki) has background info and trouble-shooting guidance.
 * [Live streaming web app](https://live.orcasound.net/)
 
 ## Playback of archived data
