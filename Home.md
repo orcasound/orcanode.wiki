@@ -83,6 +83,7 @@ At Orcasound we strive to be open about our hardware innovations, as well as sof
 
 ## Hydrophones and data acquisition hardware
 
+* [Current open hardware/software solution](https://github.com/orcasound/orcanode/wiki/Current-hardware-software-solution)
 * [Hydrophone system specs](https://github.com/orcasound/orcanode/wiki/Hydrophone-hardware-specs:-costs---calibrations): Sources and costs of hydrophones, cables, and data acquisition systems, as well as calibration curves for hydrophones we know and/or love...
 * [2018 Orcasound hardware solution](https://www.orcasound.net/2018/04/27/orcasounds-new-live-audio-solution-from-hydrophone-to-headphone-with-a-raspberry-pi-computer-and-hls-dash-streaming-software/) (blog post describing our hardware solution that's worked for >5 years)
 * [2022 low-cost hydrophone project](https://github.com/orcasound/orcanode/wiki/Low-cost-smart-hydrophone-project): insights from an innovation project funded through Experiment.com
