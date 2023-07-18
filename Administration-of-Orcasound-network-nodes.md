@@ -1,6 +1,20 @@
-# General trouble-shooting strategies for Orcasound nodes
+Last updated 18 July 2023
 
-Last updated 10 Nov 2022
+# Overview
+
+As of mid-2023, Orcasound nodes are mostly deployed as Raspberry Pi computers with the Pisound HAT. The swarm is managed by cloning a working SD card and modifying the .env file to update the node name and other metadata. Remote access is accomplished via Dataplicity.
+
+For late 2023-24 we are investigating swam management tools like Balena and Nerves.
+
+# Network administration
+
+Add outline of administration guide here... 
+
+# Troubleshooting deployed hydrophone nodes
+
+## General trouble-shooting strategies for Orcasound nodes
+
+
 
 1. ***If you are an Orcasound administrator***, check to see if the node is online via [Dataplicity.com](https://www.dataplicity.com/app/). If it's offline, then either the node computer (e.g. Raspberry Pi) has lost power or its internet connection. Power issues can arise if the whole site loses power, the battery backup fails, or the power over ethernet (POE) system fails. Internet can be lost if there's a WAN outage, the local router loses power, or there's a break in the ethernet connection. Finally, if you have power and ethernet, then troubleshoot the streaming computer itself (e.g. the Raspberry Pi could have had an SD card failure that prevents the Dataplicity software from running).
 
