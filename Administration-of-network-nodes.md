@@ -10,6 +10,22 @@ For late 2023-24 we are investigating swam management tools like Balena and Nerv
 
 Add outline of administration guide here... 
 
+## Adjust settings on a remote node
+
+1. Login to [Dataplicity](https://www.dataplicity.com/app/) using the shared administrative password
+2. Select the node of interest
+3. Change to the `pi` user with this command: `su pi`
+4. Enter the `pi` user password
+5. As user `pi` change to the home directory: `/home/pi` with the command `cd ~` or `cd /home/pi`
+6. Change to the `orcanode` directory that holds the Orcasound streaming code
+7. Edit the `.env` file (e.g. with `vi` or `nano`)
+8. If you want new settings to take effect immediately (as opposed to upon the next scheduled container restart), try this:
+
+`docker-compose down`
+`docker-compose up -d`
+
+
+
 # Troubleshooting deployed hydrophone nodes
 
 ## General trouble-shooting strategies for Orcasound nodes
