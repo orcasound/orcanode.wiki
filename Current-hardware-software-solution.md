@@ -6,6 +6,8 @@ Optimization of real time streaming playback performance and cost of underwater 
 
 <img width="966" alt="Screenshot 2023-05-09 at 12 17 58 PM" src="https://github.com/orcasound/orcanode/assets/14044595/39b27396-845d-4334-925e-0968316297b5">
 
+SV: Annotate image and get better lighting in green box!
+
 From left to right: 
 
 1. Black power cord: attach your Uninterruptible Power Source (UPS) into grounded AC power source.
@@ -22,6 +24,15 @@ Finally, power up the UPS (usually by pressing the power button briefly, or for 
 
 ## On-land hardware
 
+
+
+## Streaming software
+
+SV: Add commands to ease SD card set up
+
+1. Dataplicity (install via curl; and uninstall syntax)
+2. Crontab 
+3. .env edits
 
 
 ## 
