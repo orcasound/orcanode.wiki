@@ -11,12 +11,11 @@ Here's what the pipe looks like after a year or so in the marine environment (co
 
 Repurposing the Bush Point ground for Sunset Bay involved first cleaning up the brazed area, pipe and wire:
 
-<img width="1248" alt="Screenshot 2023-10-15 at 2 47 27 PM" src="https://github.com/orcasound/orcanode/assets/14044595/7dbdb589-1db1-4d84-bd70-ed0b711fc5ec">
+<img width="689" alt="Screenshot 2023-10-15 at 2 47 40 PM" src="https://github.com/orcasound/orcanode/assets/14044595/dac1c09b-0573-4df5-98cb-7f556ef1440c">
 
 Then I (Scott) used a heat gun to add some heat-shrink tubing over the braze (hoping that the hot inner glue would help seal the pipe-wire connection and maybe help the brazed area resist corrosion longer:
 
-<img width="972" alt="Screenshot 2023-10-15 at 2 47 02 PM" src="https://github.com/orcasound/orcanode/assets/14044595/77907858-8ada-4570-a4f2-ee8422f2898b">
-
+<img width="1248" alt="Screenshot 2023-10-15 at 2 47 27 PM" src="https://github.com/orcasound/orcanode/assets/14044595/7dbdb589-1db1-4d84-bd70-ed0b711fc5ec">
 
 ### Step 2: Deploy the grounding rod in the ocean
 
@@ -24,7 +23,7 @@ Dig, hammer, or otherwise fix the copper pipe vertically in the nearshore substr
 
 This is a lousy photo, but you can see the copper pipe strapped with two black cam cleat cargo straps to the big cement pilings under the Sunset Bay wharf: 
 
-<img width="689" alt="Screenshot 2023-10-15 at 2 47 40 PM" src="https://github.com/orcasound/orcanode/assets/14044595/dac1c09b-0573-4df5-98cb-7f556ef1440c">
+<img width="972" alt="Screenshot 2023-10-15 at 2 47 02 PM" src="https://github.com/orcasound/orcanode/assets/14044595/77907858-8ada-4570-a4f2-ee8422f2898b">
 
 Joel is running the wire through the joists on the bottom of the wharf and up to the hydrophone streaming computer.
 
