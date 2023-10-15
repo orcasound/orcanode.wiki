@@ -136,3 +136,4 @@ Examples: Orcasound Lab, Lime Kiln, North San Juan Channel
 * Panty hose trick for flow noise reduction
   * Orcasound coat-hanger technique
   * CRT 3D-printed cage
+* [Lon's saltwater-ground method](https://github.com/orcasound/orcanode/wiki/Tricks-of-the-trade#lons-saltwater-grounding-method) (to reduce 60Hz hum from nearby AC power systems)
