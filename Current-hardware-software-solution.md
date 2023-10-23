@@ -19,6 +19,8 @@ From left to right:
 
 Finally, power up the UPS (usually by pressing the power button briefly, or for some models a couple seconds). 
 
+[April 2018 blog post about Orcasound hard/soft-ware solution](https://www.orcasound.net/2018/04/27/orcasounds-new-live-audio-solution-from-hydrophone-to-headphone-with-a-raspberry-pi-computer-and-hls-dash-streaming-software/)
+
 ## Hydrophones
 
 
