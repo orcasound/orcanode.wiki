@@ -38,6 +38,7 @@ Add outline of administration guide here...
 
 * Look at the timestamp of the `latest.txt` file in the S3 bucket for Orcasound streamed data via the Quilt file viewer:
    * [Orcasound Lab](https://open.quiltdata.com/b/streaming-orcasound-net/tree/rpi_orcasound_lab/)
+   * [North San Juan Channel](https://open.quiltdata.com/b/streaming-orcasound-net/tree/rpi_north_sjc/)
    * [Port Townsend](https://open.quiltdata.com/b/streaming-orcasound-net/tree/rpi_port_townsend/)
    * [Bush Point](https://open.quiltdata.com/b/streaming-orcasound-net/tree/rpi_bush_point/)
    * [Sunset Bay](https://open.quiltdata.com/b/streaming-orcasound-net/tree/rpi_sunset_bay/)
