@@ -135,7 +135,12 @@ SYSLOG_STRUCTURED_DATA='logdna@48950 key="313dbd82f35ccbe462e6e3483984f464" tag=
 
 7. Set up remote access
 
-As of fall 2023, we use Dataplicity, but we are studying swarm management tools like `Balena.io` and Nerves...
+As of fall 2023, we use Dataplicity, but we are studying swarm management tools like (Val investigating with Andreas in :
+
+https://www.balena.io/
+https://docs.docker.com/engine/swarm/
+https://nerves-project.org/
+https://github.com/pikvm/pikvm
 
 Install via curl:
 
@@ -158,7 +163,45 @@ Do `sudo crontab -e` and add these lines:
 @reboot sleep 60 && /usr/local/bin/docker-compose -f /home/pi/orcanode/node/docker-compose.yml up -d
 ```
 
-## 
+## Val's 2021 progress procedure: 
+
+Building an OrcaNode on a Raspberry Pi
+
+1. Install Rpi operating system and put a blank ssh file in boot sector
+
+2. Connect to Rpi via command line or by dataplicity.
+
+3. su pi followed by Rpi password
+
+4. sudo apt update
+
+
+5. sudo apt upgrade
+6. sudo reboot
+
+7. sudo curl -fsSL https://get.docker.com/ -o get-docker.sh
+
+8. sudo bash get-docker.sh
+
+9. sudo usermod -aG docker $(whoami)
+
+10. sudo reboot
+
+11. # check version with
+
+docker version
+
+12. sudo apt install python3-pip -y
+
+13. sudo pip3 install docker-compose
+
+14. make a directory home/pi/hti and cd there
+
+15. git init
+
+16. clone orcanode branch: https://github.com/orcasound/orcanode.git
+
+17: create .env file and save in this directory
 
 
 # Archive of past solutions
