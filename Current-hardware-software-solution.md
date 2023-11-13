@@ -30,12 +30,133 @@ Finally, power up the UPS (usually by pressing the power button briefly, or for 
 
 ## Streaming software
 
-SV: Add commands to ease SD card set up
+### SD card set up for a Raspberry Pi
 
-1. Dataplicity (install via curl; and uninstall syntax)
-2. Crontab 
-3. .env edits
+_Last update: 11/12/2023_
 
+1. Download the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) software for your computer (with a card reader and an SD card inserted).
+
+2. Use Imager to install the latest Raspberry Pi OS.
+
+Note: if your SD card isn't new, we recommend you first use Imager to format it (FAT32). After choosing your Raspberry Pi version (e.g. 4), choose the 32 bit version of the OS (unless your Pi 4 or 5 has 8GB or more of RAM):
+
+<img width="677" alt="Screenshot 2023-11-12 at 11 35 58 PM" src="https://github.com/orcasound/orcanode/assets/14044595/faa15402-4762-4f94-9ef4-f33568788428">
+
+If successful, you should get a message like this:
+
+<img width="678" alt="Screenshot 2023-11-13 at 12 01 28 AM" src="https://github.com/orcasound/orcanode/assets/14044595/d9eca8de-84a2-4c60-b319-4e69f5b48762">
+
+This How-To assumes you install the desktop environment. Eject the SD card, insert it into your Raspberry Pi (with a monitor, mouse, keyboard, and ethernet cable attached), and turn the computer on.
+
+3. In the `pi` user's home directory, create an `orcasound` directory with `mkdir orcasound`
+
+4. Change into the new orcasound directory (with `cd orcasound`) and clone the orcanode repository, e.g with `git clone https://github.com/orcasound/orcanode.git`
+
+### DockerHub image method (from Steve Hicks):
+
+5. Pull down the pre-built orcanode image
+
+***Try first (to avoid early 2023 end of `docker-compose`***
+
+To pull down this ~2021 image -- [https://hub.docker.com/r/orcasound/orcanode](https://hub.docker.com/r/orcasound/orcanode) -- try `docker pull orcasound/orcanode`
+
+Also look at [Karan's ~2022 amd64 image](https://hub.docker.com/r/karan2704/orcabase-amd64)?
+
+***Otherwise, do what Steve said (in email to Scott & David Bain Sep 24, 2022):***
+
+5. Pull down the pre-built orcanode image
+
+Since we have the image in docker hub you technically don't need the whole repo just to run.  You just need the compose file.  But it's moved to [orcanode/node/docker-compose.rpi-pull.yml](https://github.com/orcasound/orcanode/blob/master/node/docker-compose.rpi-pull.yml)
+
+Download this `.yml` file and rename it "docker-compose.yml" and then do `docker compose build` followed by `docker compose up` in the same directory as the file.  It will pull the pre-built image down.
+
+The other thing is that the unsupported logspout image is probably more trouble that it's worth.  It's not necessary for streaming.  You can safely delete these lines from your docker-compose.yml and it might make things simpler:
+
+```
+logspout:
+    # Use unofficial logspout that's been compiled for armhf
+    # TODO: Build an updated version of this image. Looks unmaintained.
+    image: emdem/raspi-logspout
+    command: ${SYSLOG_URL}
+    restart: always
+    hostname: ${NODE_NAME}
+    env_file: .env
+    environment:
+      - SYSLOG_HOSTNAME=${NODE_NAME}
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    ports:
+      - "8000:8000"
+```
+
+If that fails, try this instead:
+
+### Build an Orcanode image from scratch:
+
+5. Follow the orcanode README installation guidance:
+
+```
+./orcanode/base/rpi/buildrpibase.sh
+docker compose ./orcanode/base/
+```
+
+### Finish by setting environmental variables & remote access software
+6. Edit your .env file
+
+To set up a basic development node, try this `.env` file template:
+
+```
+AWSSECRETACCESSKEY=
+AWS_ACCESS_KEY_ID=
+AWS_SECRET_ACCESS_KEY=
+AWS_METADATA_SERVICE_TIMEOUT=5
+AWS_METADATA_SERVICE_NUM_ATTEMPTS=0
+REGION=us-west-2
+BUCKET_TYPE=dev
+#BUCKET_TYPE=prod
+NODE_TYPE=hls-only
+#NODE_TYPE=research
+#NODE_TYPE=offline
+NODE_NAME=rpi_test_dev
+NODE_LOOPBACK=true
+SAMPLE_RATE=48000
+#SAMPLE_RATE=19200
+AUDIO_HW_ID=pisound
+CHANNELS=1
+FLAC_DURATION=30
+SEGMENT_DURATION=10
+```
+
+If you're trying to log, add these lines:
+```
+SYSLOG_URL=syslog+tls://syslog-a.logdna.com:6514
+SYSLOG_STRUCTURED_DATA='logdna@48950 key="313dbd82f35ccbe462e6e3483984f464" tag="docker"
+```
+
+7. Set up remote access
+
+As of fall 2023, we use Dataplicity, but we are studying swarm management tools like `Balena.io` and Nerves...
+
+Install via curl:
+
+`curl -s https://www.dataplicity.com/9lg2t5pk.py | sudo python`
+
+If you are using an SD card that previously utilized Dataplicity (e.g. you're upgrading Dataplicity), then you should uninstall before running the above `curl` command afresh. [Uninstall Dataplicity in 3 steps](https://docs.dataplicity.com/docs/agent-upgrade-uninstall-data):
+
+```
+sudo rm -rf /opt/dataplicity
+sudo apt purge -y supervisor
+sudo rm -rf /etc/supervisor
+```
+
+8. Set up crontab
+
+Do `sudo crontab -e` and add these lines:
+
+```
+0 0 * * * /usr/local/bin/docker-compose -f /home/pi/orcanode/node/docker-compose.yml down && /usr/local/bin/docker-compose -f /home/pi/orcanode/node/docker-compose.yml up -d
+@reboot sleep 60 && /usr/local/bin/docker-compose -f /home/pi/orcanode/node/docker-compose.yml up -d
+```
 
 ## 
 
