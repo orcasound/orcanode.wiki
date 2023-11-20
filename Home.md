@@ -25,8 +25,10 @@ A longer-term goal is to increase our collective listening capabilities througho
   * Oregon coast OOI/RSN nodes
     * Eventually we should build a separate page for all OOI/RSN hydrophones of interest, but for now:
     * [Karan's 2022 GSoC project for Orcasound](https://gist.github.com/karan2704/1f1827728d9ad6d179dc9d09a970de8e#phase-2): increase access to OOI hydrophones
+
     * OOI Regional Cabled Array map:
 <img width="900" alt="Screenshot 2023-02-23 at 5 26 22 PM" src="https://user-images.githubusercontent.com/14044595/221069513-a0599c42-4de1-427b-be2e-1608fc823dfb.png">
+
   * California coast
     * MARS mooring in Monterey Bay, CA (John Ryan)
       * Live audio: [MBARI Soundscape Listening Room](https://www.mbari.org/soundscape-listening-room/) (mp3 stream via ??)
