@@ -40,7 +40,7 @@ A longer-term goal is to increase our collective listening capabilities througho
 In addition to distilled links and resources below, see this [Orcasound blog post with shortcuts to 24/7 cabled hydrophone deployments in BC, Canada](https://www.orcasound.net/2018/03/29/shortcuts-for-listening-to-the-canadian-pacific/).
 
 * SRKW monitoring (inland waters and outer coast, BC)
-  * [BC Hydrophone Network](https://www.bcwhales.org/bchydrophonenetwork)
+  * [BC Hydrophone Network](https://www.bcwhales.org/bchydrophonenetwork) with archived data access/visualization via [whalesound.ca web site](https://whalesound.ca/) and its [interactive map](https://whalesound.ca/map/) (launched fall, 2023)
     * CetaceaLab (Northern BC)
     * Bella Bella (Central BC)
     * [OrcaLab](orcalab.org) (Johnstone Strait, north end of Vancouver Island)
