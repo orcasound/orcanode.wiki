@@ -30,9 +30,15 @@ Add outline of administration guide here...
 
 ## General trouble-shooting strategies for Orcasound nodes
 
+About once a week, it's good to do verify that all nodes are still online and streaming live audio data from the hydrophone through cloud storage to the web-based player. Below are steps to conduct that weekly check and fix things when they break. 
 
+If a node is offline, then either the node computer (e.g. Raspberry Pi) has lost power or its internet connection. Power issues can arise if the whole site loses power, the battery backup fails, or the power over ethernet (POE) system fails. Internet can be lost if there's a WAN outage, the local router loses power, or there's a break in the ethernet connection. Finally, if you have power and ethernet, then you may need to login remotely to troubleshoot the streaming computer itself (e.g. the Raspberry Pi could have had an SD card failure that prevents the Dataplicity software from running).
 
-1. ***If you are an Orcasound administrator***, check to see if the node is online via [Dataplicity.com](https://www.dataplicity.com/app/). If it's offline, then either the node computer (e.g. Raspberry Pi) has lost power or its internet connection. Power issues can arise if the whole site loses power, the battery backup fails, or the power over ethernet (POE) system fails. Internet can be lost if there's a WAN outage, the local router loses power, or there's a break in the ethernet connection. Finally, if you have power and ethernet, then troubleshoot the streaming computer itself (e.g. the Raspberry Pi could have had an SD card failure that prevents the Dataplicity software from running).
+### Step 1: Check node status
+
+1. ***If you are an Orcasound administrator***, check to see if the node is online via [Dataplicity.com](https://www.dataplicity.com/app/). If it's offline, then the device on Dataplicity will be shown in red and remote access will not be possible:
+
+<img width="1316" alt="Screenshot 2024-04-09 at 2 54 45 PM" src="https://github.com/orcasound/orcanode/assets/14044595/9c14097b-6235-4da6-9544-7f3cdc7874af">
 
 2. ***If you don't have Dataplicity admin access***, there are a few ways you can assess whether audio data are making it to the Amazon S3 streaming data bucket and/or your browser:
 
@@ -64,7 +70,24 @@ The date and time for the manifest file should be less than 1-2 minutes old if t
 
 <img width="489" alt="Screen Shot 2022-11-10 at 3 26 11 PM" src="https://user-images.githubusercontent.com/14044595/201227455-eb7f7c67-0896-421e-a710-4c74ee97d9a7.png">
 
+### Step 2: Resolve power & Internet issues
 
+Assuming the node is using the current (2023-24) Orcasound hardware and software solution, follow these steps to ensure the node has power and Internet access:
+
+1. *Is the UPS (Uninterruptible Power Supply) plugged in and on?* If so, it should have a green light on. If not, plug it back in (if necessary) and turn it on by holding the power button down for a couple seconds. If it doesn't turn on, replace it.
+2. *Is the POE (Power Over Ethernet) injector plugged in and on?* If so, it should have a solid green light on. If not, ensure the wall wart power supply is still plugged into the UPS (on the surge and battery side) and that the barrel connector at the termination of the wall wart's wire is inserted fully in the POE injector. If the green light doesn't turn on, then replace at least the wall wart, and possibly the POE injector as well.
+
+Here is a photo of a UPS and POE injector in working condition:
+
+![IMG_20180915_152603](https://github.com/orcasound/orcanode/assets/14044595/7789dfeb-00a8-4652-809e-d38cec70de08)
+
+3. *If the UPS and POE injector lights are green*, proceed to the Raspberry Pi and examine the POE splitter. It should have a solid yellow or green light on indicating that power is reaching it from the injector via the ethernet cable. If the light is not on, try unplugging the ethernet cable, looking for corrosion, cleaning corrosion if necessary, and re-plugging the cable. If the splitter power light still isn't on, look for damage along the existing ethernet cable and try replacing it. If that doesn't work, try replacing the splitter and/or injector.
+4. *If the POE splitter has power*, then check look at the Raspberry Pi where the USB C plug gets power from the POE splitter. The nearest LED should be solid red if the Raspberry Pi has power. If the red light isn't on, then try replacing the POE splitter and/or injector. If that doesn't work, replace the Raspberry Pi.
+5. *If the Raspberry Pi has power*, then check that it also is getting an Internet connection. Look at the ethernet jack on the Raspberry Pi to see if the internet activity light (yellow-orange) is flashing intermittently. If it is not, try unplugging it, looking for corrosion, cleaning corrosion if necessary, and re-plugging the cable. If that doesn't work, consider replacing the POE splitter and/or injector and/or the ethernet cable connecting them.
+
+### Step 3: Login remotely to restart the streaming container
+
+Documentation coming...
 
 
 
