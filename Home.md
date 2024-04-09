@@ -66,7 +66,7 @@ In addition to distilled links and resources below, see this [Orcasound blog pos
 
 ## Live streaming
 
-* Low-latency "live" streaming from Orcasound hydrophones is the main purpose of the [orcanode repository](https://github.com/orcasound/orcanode). The [orcanode README](https://github.com/orcasound/orcanode/blob/master/README.md) has info about our architecture, adding a node, and running tests locally and in the [dev.orcasound.net subdomain](https://github.com/orcasound/orcanode/blob/master/README.md#running-an-end-to-end-test); the [orcanode wiki](https://github.com/orcasound/orcanode/wiki) has background info and trouble-shooting guidance.
+* Low-latency "live" streaming from Orcasound hydrophones is the main purpose of the [orcanode repository](https://github.com/orcasound/orcanode). The [orcanode README](https://github.com/orcasound/orcanode/blob/master/README.md) has info about our architecture, adding a node, and running tests locally and in the [dev.orcasound.net subdomain](https://github.com/orcasound/orcanode/blob/master/README.md#running-an-end-to-end-test); the [orcanode wiki](https://github.com/orcasound/orcanode/wiki) has background info and [trouble-shooting guidance](https://github.com/orcasound/orcanode/wiki/Administration-of-network-nodes#general-trouble-shooting-strategies-for-orcasound-nodes).
 * Playback of the live streams happens through [Orcasound's live-listening web app](https://live.orcasound.net/). The code for the web app can be found in the [orcasite repo](https://github.com/orcasound/orcasite) where you'll also find documentation in the README and wiki.
 
 ## Playback of archived data
