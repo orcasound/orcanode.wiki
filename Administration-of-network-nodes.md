@@ -90,11 +90,16 @@ Here is a photo of a UPS and POE injector in working condition:
 This procedure requires you to be an Orcasound administrator. If you are not one and would like to be, please contact admin@orcasound.net 
 
 1. Access the node remotely via [Dataplicity.com](https://www.dataplicity.com/app/) (admin login required). If node is  online, then the device on Dataplicity will be shown in green. Select it to enter a remote terminal. 
+
 2. Login using the node-specific credentials.
-3.Upon successful login, change to the directory where the Docker container is invoked. It should be accessible either in ~/orcanode or ~/orcanode/node so use one of these commands to change directory:
+
+3.Upon successful login, change to the directory where the Docker container is invoked. It should be accessible either in ~/orcanode or ~/orcanode/node (depending on the version of the orcanode code that is installed on the node computer) — so use one of these commands to change directory:
 ‘cd ~/orcanode’ or ‘cd ~/orcanode/node’
+
 4. Stop any currently-running containers with this command: ‘docker-compose down’ and wait ~10 seconds for completion. 
+
 5. Resultant the container with this command: ‘docker-compose up -d’ and wait ~15 seconds for completion.
+
 6. Wait about a minute and then verify that audio data are streaming successfully from the node (see other troubleshoot topics above). 
 
 It may also be informative to remotely monitor the container processes, e.g. with the ‘htop’ command filtered for ‘ffmpeg’ (for the ADC process generating audio files and manifests) or the phrase ‘upload’ (for the file transfers to the S3 data buckets).
