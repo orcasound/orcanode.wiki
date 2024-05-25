@@ -93,7 +93,7 @@ This procedure requires you to be an Orcasound administrator. If you are not one
 
 2. Login using the node-specific credentials.
 
-3.Upon successful login, change to the directory where the Docker container is invoked. It should be accessible either in ~/orcanode or ~/orcanode/node (depending on the version of the orcanode code that is installed on the node computer) — so use one of these commands to change directory:
+3. Upon successful login, change to the directory where the Docker container is invoked. It should be accessible either in ~/orcanode or ~/orcanode/node (depending on the version of the orcanode code that is installed on the node computer) — so use one of these commands to change directory:
 ‘cd ~/orcanode’ or ‘cd ~/orcanode/node’
 
 4. Stop any currently-running containers with this command: ‘docker-compose down’ and wait ~10 seconds for completion. 
