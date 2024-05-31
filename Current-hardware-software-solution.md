@@ -30,6 +30,40 @@ Finally, power up the UPS (usually by pressing the power button briefly, or for 
 
 ## Streaming software
 
+### SD card cloning procedure (for Rpi)
+_Last update: 5/30/2024_
+
+1. Detatch ethernet and turn off wireless for the Rpi you are using to clone. (If you don't you may disrupt the Dataplicity installation for the existing, working node...)
+
+2. Boot up the Rpi with a working node SD card (with keyboard, mouse, and monitor attached)
+
+3. Start the "SD Card Copier" application from the Raspberry menu's Accessories menu.
+
+4. Check and note the device name of the current SD card (so you know what device should be the source for the cloning processes).
+
+5. Insert a blank SD card (of the same capacity as the source card) using e.g. a USB card reader, and then start the copying process from the current SD as a source to the blank SD card as the target.
+
+6. Wait. The copying will take 10-15 minutes.
+
+7. Shutdown and reboot using the new card.
+
+8. Edit the .env file in the subdirectory of ~/orcanode that contains the .yml for the Docker container. Change the node name to be unique, or to match the name of the node where the SD card will be deployed.
+
+9. Remove Dataplicity. [Uninstall Dataplicity in 3 steps](https://docs.dataplicity.com/docs/agent-upgrade-uninstall-data):
+
+```
+sudo rm -rf /opt/dataplicity
+sudo apt purge -y supervisor
+sudo rm -rf /etc/supervisor
+```
+
+10. Attach Rpi to ethernet or other Internet access.
+
+11. Browse to Dataplicity, login as an Orcasound admin, delete the old device (noting it's name and description), and install a new device node using the provided curl command to install Dataplicity client on the node SD card. 
+
+12. Test the streaming software and check the cron jobs are what you want for the node. (As of 5/30/24: User pi crontab is commented out and `sudo crontab -e` yields both a 24-hour restart of the container and a restart of the streaming container upon a reboot event.
+
+
 ### SD card set up for a Raspberry Pi
 
 _Last update: 11/12/2023_
@@ -137,10 +171,13 @@ SYSLOG_STRUCTURED_DATA='logdna@48950 key="313dbd82f35ccbe462e6e3483984f464" tag=
 
 As of fall 2023, we use Dataplicity, but we are studying swarm management tools like (Val investigating with Andreas in :
 
-https://www.balena.io/
-https://docs.docker.com/engine/swarm/
-https://nerves-project.org/
-https://github.com/pikvm/pikvm
+- https://www.balena.io/
+
+- https://docs.docker.com/engine/swarm/
+
+- https://nerves-project.org/
+
+- https://github.com/pikvm/pikvm
 
 Install via curl:
 
