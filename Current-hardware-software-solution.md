@@ -47,7 +47,7 @@ _Last update: 5/30/2024_
 
 7. Shutdown and reboot using the new card.
 
-8. Edit the .env file in the subdirectory of ~/orcanode that contains the .yml for the Docker container. Change the node name to be unique, or to match the name of the node where the SD card will be deployed.
+8. Edit the .env file in the subdirectory of ~/orcanode that contains the .yml for the Docker container. Change the node name to be unique, or to match the name of the node where the SD card will be deployed. Change BUCKET_TYPE to dev. 
 
 9. Remove Dataplicity. [Uninstall Dataplicity in 3 steps](https://docs.dataplicity.com/docs/agent-upgrade-uninstall-data):
 
@@ -57,11 +57,19 @@ sudo apt purge -y supervisor
 sudo rm -rf /etc/supervisor
 ```
 
-10. Attach Rpi to ethernet or other Internet access.
+10. Shutdown, attach Rpi to ethernet or other Internet access, and reboot. 
 
 11. Browse to Dataplicity, login as an Orcasound admin, delete the old device (noting it's name and description), and install a new device node using the provided curl command to install Dataplicity client on the node SD card. 
 
-12. Test the streaming software and check the cron jobs are what you want for the node. (As of 5/30/24: User pi crontab is commented out and `sudo crontab -e` yields both a 24-hour restart of the container and a restart of the streaming container upon a reboot event.
+12. With a synthetic sound source like a radio attached to the Pisound input, test the end-to-end streaming using the [dev.orcasound.net web app](https://dev.orcasound.net/). 
+
+13. Check the cron jobs are what you want for the node. (As of 5/30/24: User pi crontab is commented out and `sudo crontab -e` yields both a 24-hour restart of the container and a restart of the streaming container upon a reboot event.)
+
+14. Stop the streaming container. 
+
+15. Finally, edit .env file, setting BUCKET_TYPE to prod. 
+
+16. Shutdown and transpor cloned SD card to the relevant network node for deployment. 
 
 
 ### SD card set up for a Raspberry Pi
