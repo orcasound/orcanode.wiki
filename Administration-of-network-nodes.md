@@ -10,15 +10,15 @@ This section includes step-by-step guides to adding a hydrophone node (live audi
 
 ## Set up a new node in the Orcasound hydrophone network
 
-1. Procure and set up all the hardware and an SD card with the appropriate version of the `orcanode` software
-2. Power up the node computer by attaching it via an live Power Over Ethernet (POE) cable
-3. Use a pair of headphones to monitor the live audio signal and do a "tap test" on the hydrophone to ensure it is working and the software is running locally.
-4. Check to be sure the internet connection is working and the audio data are streaming to cloud-based storage.
-5. Deploy the hydrophone.
+1. Procure and set up all the [recommended Orcasound hardware and software](https://github.com/orcasound/orcanode/wiki/Current-hardware-software-solution#current-orcasound-solution-or-live-ocean-listening), including a high-endurance SD card with the `orcanode` software installed.
+2. Power up the node computer by attaching it via a live Power Over Ethernet (POE) cable
+3. Use a pair of headphones to monitor the live audio signal (via the output jack on the Pisound DAC HAT) and do a "tap test" on the hydrophone(s) to ensure there is a mono or stereo signal and that the software is running locally (with LOOPBACK enabled).
+4. Follow the [general Orcasound trouble-shooting procedures](https://github.com/orcasound/orcanode/wiki/Administration-of-network-nodes#general-trouble-shooting-strategies-for-orcasound-nodes) to be sure the internet connection is working and the audio data are streaming to cloud-based storage.
+5. Deploy the hydrophone!
 6. Do a "rock test" to ensure the hydrophone is still working and to measure end-to-end latency of the streaming system.
-7. Add the new node to the feed table for the `orcasite` live-listening web app.
-8. Update the feed page for the location with deployment details and a photo.
-9. Add the new node to the OrcaHello AI pipeline (manually in 2024, possibly automated in 2025)
+7. Add the new node to the feed table for the live-listening web app via the `Create` button within the [orcasite admin UI](https://live.orcasound.net/admin?api=Radio&resource=Feed&table=&action_type=read&action=read). If you don't yet have an admin account, first [register](https://live.orcasound.net/register) and then request upgrade to administrator role via email to admin@orcasound.net ...
+8. Update the new feed page for the location with deployment details and a site photo.
+9. Add the new node to the OrcaHello AI pipeline (manually in 2024, possibly automated in 2025).
 
 ## Adjust settings on a remote node
 
