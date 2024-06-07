@@ -1,14 +1,24 @@
-Last updated 18 July 2023
-
 # Overview
 
-As of mid-2023, Orcasound nodes are mostly deployed as Raspberry Pi computers with the Pisound HAT. The swarm is managed by cloning a working SD card and modifying the .env file to update the node name and other metadata. Remote access is accomplished via Dataplicity.
+As of mid-2024, Orcasound nodes are mostly deployed as Raspberry Pi computers with the Pisound HAT. The swarm is managed by cloning a working SD card and modifying the .env file to update the node name and other metadata. Remote access is accomplished via Dataplicity.
 
-For late 2023-24 we are investigating swam management tools like Balena and Nerves.
+A goal for 2024 is to investigate swarm management tools like Balena and Nerves, and ultimately migrate to one of them (from Dataplicity) at the same time we release a new version of the `orcanode` code base.
 
 # Network administration
 
-Add outline of administration guide here... 
+This section includes step-by-step guides to adding a hydrophone node (live audio "feed") to the Orcasound network, adjusting them once they are functional, and remotely investigating their performance.
+
+## Set up a new node in the Orcasound hydrophone network
+
+1. Procure and set up all the hardware and an SD card with the appropriate version of the `orcanode` software
+2. Power up the node computer by attaching it via an live Power Over Ethernet (POE) cable
+3. Use a pair of headphones to monitor the live audio signal and do a "tap test" on the hydrophone to ensure it is working and the software is running locally.
+4. Check to be sure the internet connection is working and the audio data are streaming to cloud-based storage.
+5. Deploy the hydrophone.
+6. Do a "rock test" to ensure the hydrophone is still working and to measure end-to-end latency of the streaming system.
+7. Add the new node to the feed table for the `orcasite` live-listening web app.
+8. Update the feed page for the location with deployment details and a photo.
+9. Add the new node to the OrcaHello AI pipeline (manually in 2024, possibly automated in 2025)
 
 ## Adjust settings on a remote node
 
