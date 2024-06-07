@@ -19,10 +19,15 @@ Add outline of administration guide here...
 5. As user `pi` change to the home directory: `/home/pi` with the command `cd ~` or `cd /home/pi`
 6. Change to the `orcanode` directory that holds the Orcasound streaming code (`~/orcanode` or `~/orcanode/node`)
 7. Edit the `.env` file (e.g. with `vi` or `nano`)
-8. If you want new settings to take effect immediately (as opposed to upon the next scheduled container restart), try this:
+8. If you want new settings to take effect immediately (as opposed to upon the next scheduled container restart), try these commands:
 
 `docker-compose down`
+
+and (after ~15 seconds for the Docker container to stop) then
+
 `docker-compose up -d`
+
+to restart the container.
 
 ## Access a running container on a remote node
 
