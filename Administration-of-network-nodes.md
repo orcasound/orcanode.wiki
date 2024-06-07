@@ -17,13 +17,39 @@ Add outline of administration guide here...
 3. Change to the `pi` user with this command: `su pi`
 4. Enter the `pi` user password for that node
 5. As user `pi` change to the home directory: `/home/pi` with the command `cd ~` or `cd /home/pi`
-6. Change to the `orcanode` directory that holds the Orcasound streaming code
+6. Change to the `orcanode` directory that holds the Orcasound streaming code (`~/orcanode` or `~/orcanode/node`)
 7. Edit the `.env` file (e.g. with `vi` or `nano`)
 8. If you want new settings to take effect immediately (as opposed to upon the next scheduled container restart), try this:
 
 `docker-compose down`
 `docker-compose up -d`
 
+## Access a running container on a remote node
+
+1. Login to [Dataplicity](https://www.dataplicity.com/app/) using the shared administrative password
+2. Select the node of interest
+3. Change to the `pi` user with this command: `su pi`
+4. Enter the `pi` user password for that node
+5. As user `pi` change to the home directory: `/home/pi` with the command `cd ~` or `cd /home/pi`
+6. Change to the `orcanode` directory that holds the Orcasound streaming code (`~/orcanode` or `~/orcanode/node`)
+7. Use command `docker ps` to find the name of the running streaming container
+8. Get a shell in the running container with this command:
+
+```
+docker exec -it orcanode_streaming_1 /bin/bash
+```
+
+where the string `orcanode_streaming_1` matches the name of the running streaming container. If successful, you should get a new prompt -- something like this: `root@4860bba5bb76:~#`
+
+9. Execute commands to explore directories, files, and processes from perspective of the containerized running `orcanode` code, e.g.:
+
+```
+ls /tmp
+ls /tmp/rpi_sunset_bay/hls
+ls -lt --full-time /tmp/rpi_sunset_bay/hls/1717743618/
+htop
+...
+```
 
 
 # Troubleshooting deployed hydrophone nodes
