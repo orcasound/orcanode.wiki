@@ -101,11 +101,9 @@ If it is not within 24 hours of the current time, then the node is offline, so *
 
 <img width="411" alt="Screen Shot 2022-11-10 at 3 21 43 PM" src="https://user-images.githubusercontent.com/14044595/201227430-6228374c-f4b2-4c36-848c-5cf7ad61b1a8.png">
 
-
 Then navigate to the `hls` folder for the node of interest within the streaming bucket and paste/enter the epoch datetime into the search filter. This should list the S3 object named in the `latest.txt` file which you can then select to see the latest manifest file (the one named `live.m3u8`). The UI should look something like this:
 
 <img width="440" alt="Screen Shot 2022-11-10 at 3 25 46 PM" src="https://user-images.githubusercontent.com/14044595/201227444-3c1287f4-a95b-416d-93dc-175915b35b40.png">
-
 
 The date and time for the manifest file should be less than 1-2 minutes old if the node is live streaming successfully. Here is an example from 11/10/2022 that suggests the Bush Point node is still offline and most recently succeeded in updating the manifest file about 2 days ago, on 11/8/2022:
 
@@ -116,6 +114,7 @@ The date and time for the manifest file should be less than 1-2 minutes old if t
 Assuming the node is using the current (2023-24) Orcasound hardware and software solution, follow these steps to ensure the node has power and Internet access:
 
 1. *Is the UPS (Uninterruptible Power Supply) plugged in and on?* If so, it should have a green light on. If not, plug it back in (if necessary) and turn it on by holding the power button down for a couple seconds. If it doesn't turn on, replace it.
+
 2. *Is the POE (Power Over Ethernet) injector plugged in and on?* If so, it should have a solid green light on. If not, ensure the wall wart power supply is still plugged into the UPS (on the surge and battery side) and that the barrel connector at the termination of the wall wart's wire is inserted fully in the POE injector. If the green light doesn't turn on, then replace at least the wall wart, and possibly the POE injector as well.
 
 Here is a photo of a UPS and POE injector in working condition:
@@ -123,8 +122,14 @@ Here is a photo of a UPS and POE injector in working condition:
 ![IMG_20180915_152603](https://github.com/orcasound/orcanode/assets/14044595/7789dfeb-00a8-4652-809e-d38cec70de08)
 
 3. *If the UPS and POE injector lights are green*, proceed to the Raspberry Pi and examine the POE splitter. It should have a solid yellow or green light on indicating that power is reaching it from the injector via the ethernet cable. If the light is not on, try unplugging the ethernet cable, looking for corrosion, cleaning corrosion if necessary, and re-plugging the cable. If the splitter power light still isn't on, look for damage along the existing ethernet cable and try replacing it. If that doesn't work, try replacing the splitter and/or injector.
-4. *If the POE splitter has power*, then check look at the Raspberry Pi where the USB C plug gets power from the POE splitter. The nearest LED should be solid red if the Raspberry Pi has power. If the red light isn't on, then try replacing the POE splitter and/or injector. If that doesn't work, replace the Raspberry Pi.
+
+4. *If the POE splitter has power*, then look at the Raspberry Pi where the USB C plug brings power to the Raspberry Pi from the POE splitter. The nearest LED should be solid red if the Raspberry Pi has power. If the red light isn't on, then try replacing the POE splitter and/or injector. If that doesn't work, replace the Raspberry Pi.
+
 5. *If the Raspberry Pi has power*, then check that it also is getting an Internet connection. Look at the ethernet jack on the Raspberry Pi to see if the internet activity light (yellow-orange) is flashing intermittently. If it is not, try unplugging it, looking for corrosion, cleaning corrosion if necessary, and re-plugging the cable. If that doesn't work, consider replacing the POE splitter and/or injector and/or the ethernet cable connecting them.
+
+6. *Is the SD card active?* Upon a successful bootup, you should see activity on the green LED immediately next to the red power LED. After the bootup period (about ~60 seconds), if the orcanode code is successfully reading data from the `pisound` device, the green LED should be intermittently, randomly flickering. If it is not (e.g. the green LED is lit continuously, you may have a bad Raspberry Pi or a corrupt SD card. Try the card in a different Raspberry Pi; if it works then the original Raspberry Pi isn't functional. Alternatively or additionally, try use a fresh Raspbian OS SD card to see if the Raspberry Pi boots up ok with it; if it does, then the orginal SD card with the orcanode code is corrupt.
+
+7. *Is the Pisound HAT recognized as an audio device?* It is rare, but sometimes a Raspberry Pi will boot up, but not find an otherwise functional Pisound ADC. To double-check the Pisound board has been noticed by the Raspberry Pi, you can watch during bootup for a double red LED flash (adjacent to the XLR jacks) and/or run this command once you are logged in remotely as user `pi` (see next Step): `arecord -L` which should list about 5 entries related to the `pisound` audio device.
 
 ### Step 3: Login remotely to restart the streaming container
 
@@ -137,9 +142,11 @@ This procedure requires you to be an Orcasound administrator. If you are not one
 3. Upon successful login, change to the directory where the Docker container is invoked. It should be accessible either in ~/orcanode or ~/orcanode/node (depending on the version of the orcanode code that is installed on the node computer) — so use one of these commands to change directory:
 ‘cd ~/orcanode’ or ‘cd ~/orcanode/node’
 
+4. 
+
 4. Stop any currently-running containers with this command: ‘docker-compose down’ and wait ~10 seconds for completion. 
 
-5. Resultant the container with this command: ‘docker-compose up -d’ and wait ~15 seconds for completion.
+5. Restart the container with this command: ‘docker-compose up -d’ and wait ~15 seconds for completion.
 
 6. Wait about a minute and then verify that audio data are streaming successfully from the node (see other troubleshoot topics above). 
 
