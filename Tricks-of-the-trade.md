@@ -19,7 +19,7 @@ Then I (Scott) used a heat gun to add some heat-shrink tubing over the braze (ho
 
 ### Step 2: Deploy the grounding rod in the ocean
 
-Dig, hammer, or otherwise fix the copper pipe vertically in the nearshore substrate so that the deepest point extends below the depth of maximum lowest low water. Then secure the pipe to any available structure that allows you to run the wire back to your audio equipment. We often run it up a piling of a wharf, or just along with the hydrophone cable (e.g. through any intertidal protection).
+Dig, hammer, or otherwise fix the copper pipe vertically in the nearshore substrate so that it is at least in wet rocks/sand, but ideally so that the deepest point on the pipe extends below the lowest low water level in your site's annual tidal cycle. Then secure the pipe to any available structure that allows you to run the wire back to your audio equipment. We often run it up a piling of a wharf, or just along with the hydrophone cable (e.g. through any intertidal protection).
 
 This is a lousy photo, but you can see the copper pipe strapped with two black cam cleat cargo straps to the big cement pilings under the Sunset Bay wharf: 
 
