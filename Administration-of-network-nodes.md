@@ -77,11 +77,13 @@ If a node is offline, then either the node computer (e.g. Raspberry Pi) has lost
 
 ### Step 1: Check node status
 
-1. ***If you are an Orcasound administrator***, check to see if the node is online via [Dataplicity.com](https://www.dataplicity.com/app/). If it's offline, then the device on Dataplicity will be shown in red and remote access will not be possible:
+1. As of mid-2024 you can check on your node via the [Orcasound network status dashboard](https://orcanodemonitor.azurewebsites.net/) built by David Thaler.
+
+2. ***If you are an Orcasound administrator***, check to see if the node is online via [Dataplicity.com](https://www.dataplicity.com/app/). If it's offline, then the device on Dataplicity will be shown in red and remote access will not be possible:
 
 <img width="1316" alt="Screenshot 2024-04-09 at 2 54 45 PM" src="https://github.com/orcasound/orcanode/assets/14044595/9c14097b-6235-4da6-9544-7f3cdc7874af">
 
-2. ***If you don't have Dataplicity admin access***, there are a few ways you can assess whether audio data are making it to the Amazon S3 streaming data bucket and/or your browser:
+3. ***If you don't have Dataplicity admin access***, there are a few ways you can assess whether audio data are making it to the Amazon S3 streaming data bucket and/or your browser:
 
 * Look at the timestamp of the `latest.txt` file in the S3 bucket for Orcasound streamed data via the Quilt file viewer:
    * [Orcasound Lab](https://open.quiltdata.com/b/streaming-orcasound-net/tree/rpi_orcasound_lab/)
