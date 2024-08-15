@@ -105,6 +105,14 @@ At Orcasound we strive to be open about our hardware innovations, as well as sof
 
 Examples: Port Townsend, Seattle Aquarium, Neah Bay, Bush Point, MaST Center, Sunset Bay
 
+The Labcore-40 hydrophone deployed from 2007-2011 at the Seattle Aquarium was one of our longest-lasting hardware configurations. The hydrophone was simply dangled between two of the pilings underneath the outer section of the pier with the computer getting power and internet access in the non-public "breezeway." The only failure there occurred when Scott waited too long to de-foul the cable and it broke from the weight of anemones and mussels! Here are a few record shots:
+
+![IMG_20190731_134920](https://github.com/user-attachments/assets/5f89ae4a-f6d2-4ba3-933a-9ae94efb5df0)
+
+![IMG_5994 JPG](https://github.com/user-attachments/assets/b13729b5-d27d-4868-9aee-4f97f0f5d48f)
+
+![IMG_1694 JPG](https://github.com/user-attachments/assets/a6b642f0-1538-4479-9ea9-507ce0182d27)
+
 
 #### Crack-of-convenience techniques
 
