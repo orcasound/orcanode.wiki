@@ -69,7 +69,7 @@ sudo rm -rf /etc/supervisor
 
 15. Finally, edit .env file, setting BUCKET_TYPE to prod. 
 
-16. Shutdown and transpor cloned SD card to the relevant network node for deployment. 
+16. Shutdown and transport cloned SD card to the relevant network node for deployment. 
 
 
 ### SD card set up for a Raspberry Pi
