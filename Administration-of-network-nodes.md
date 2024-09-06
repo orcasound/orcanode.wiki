@@ -152,7 +152,10 @@ This procedure requires you to be an Orcasound administrator. If you are not one
 
 6. Wait about a minute and then verify that audio data are streaming successfully from the node (see other troubleshoot topics above). 
 
-It may also be informative to remotely monitor the container processes, e.g. with the ‘htop’ command filtered for ‘ffmpeg’ (for the ADC process generating audio files and manifests) or the phrase ‘upload’ (for the file transfers to the S3 data buckets).
+It may also be informative to remotely monitor the container processes, e.g. with the ‘htop’ command filtered for ‘ffmpeg’ (for the ADC process generating audio files and manifests) or the phrase ‘upload’ (for the file transfers to the S3 data buckets). If you need to study files within the running container (e.g. watching what is getting written to the /tmp file or examine logs), try this docker syntax for getting a shell in a running container: 
+
+```docker exec -it orcanode_streaming_1 /bin/bash```
+
 
 
 
