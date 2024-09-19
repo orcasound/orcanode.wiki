@@ -22,6 +22,8 @@ This section includes step-by-step guides to adding a hydrophone node (live audi
 
 ## Adjust settings on a remote node
 
+### Change configuration via environment variables
+
 1. Login to [Dataplicity](https://www.dataplicity.com/app/) using the shared administrative password
 2. Select the node of interest
 3. Change to the `pi` user with this command: `su pi`
@@ -38,6 +40,23 @@ and (after ~15 seconds for the Docker container to stop) then
 `docker-compose up -d`
 
 to restart the container.
+
+### Adjust cron jobs for container restarts
+
+Pending a re-write of the orcanode code, we use a cronjob to recover from an extended power loss and prevent the streaming audio manifest file from getting too large. Here is the current method for editing the cron jobs (assuming you've gained remote access via e.g. Dataplicity and are user `pi`):
+
+1. Execute `sudo crontab -e` to edit the root user cron job table.
+2. Edit the last couple lines of the crontab (see example below). The default editor is Vi, so to save any changes and close the editor, use the command `ZZ`
+
+**Crontab jobs (last updated 9/18/2024):**
+```
+# m h  dom mon dow   command
+0 0 * * * /usr/local/bin/docker-compose -f /home/pi/orcanode/node/docker-compose.yml down && /usr/local/bin/docker-compose -f /home/pi/orcanode/node/docker-compose.yml up -d
+@reboot sleep 60 && /usr/local/bin/docker-compose -f /home/pi/orcanode/node/docker-compose.yml down && /usr/local/bin/docker-compose -f /home/pi/orcanode/node/docker-compose.yml up -d
+```
+
+It may also be worth checking the local crontab for user `pi` by executing `crontab -e` and using the default Pico editor to comment out or delete any jobs so that the crontab takes no actions regarding the Docker container(s).
+
 
 ## Access a running container on a remote node
 
