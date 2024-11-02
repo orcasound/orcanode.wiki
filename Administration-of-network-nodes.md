@@ -19,6 +19,7 @@ This section includes step-by-step guides to adding a hydrophone node (live audi
 7. Add the new node to the feed table for the live-listening web app via the `Create` button within the [orcasite admin UI](https://live.orcasound.net/admin?api=Radio&resource=Feed&table=&action_type=read&action=read). If you don't yet have an admin account, first [register](https://live.orcasound.net/register) and then request upgrade to administrator role via email to admin@orcasound.net ...
 8. Update the new feed page for the location with deployment details and a site photo.
 9. Add the new node to the OrcaHello AI pipeline (manually in 2024, possibly automated in 2025). See [Michelle's step-by-step guide to adding a node to the ML pipeline](https://github.com/orcasound/aifororcas-livesystem/issues/128#issuecomment-1663050076).
+10. Add a [Mezmo view](https://app.mezmo.com/313dbd82f3/logs/view) for viewing the logs.  One way to do this is by going to the [Orcanode Monitor dashboard](https://orcanodemonitor2.azurewebsites.net/), clicking on the Mezmo cell for the node that says "NoView" to bring up a view for that node, and then clicking Save.
 
 ## Adjust settings on a remote node
 
