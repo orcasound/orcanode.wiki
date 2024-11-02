@@ -1,6 +1,6 @@
 # Overview
 
-As of mid-2024, Orcasound nodes are mostly deployed as Raspberry Pi computers with the Pisound HAT. The swarm is managed by cloning a working SD card and modifying the .env file to update the node name and other metadata. Remote access is accomplished via Dataplicity.
+As of mid-2024, Orcasound nodes are mostly deployed as Raspberry Pi computers with the Pisound HAT. The swarm is managed by cloning a working SD card and modifying the .env file to update the node name and other metadata. Remote access is accomplished via [Dataplicity](https://www.dataplicity.com/app/).
 
 A goal for 2024 is to investigate swarm management tools like Balena and Nerves, and ultimately migrate to one of them (from Dataplicity) at the same time we release a new version of the `orcanode` code base.
 
@@ -11,9 +11,9 @@ This section includes step-by-step guides to adding a hydrophone node (live audi
 ## Set up a new node in the Orcasound hydrophone network
 
 1. Procure and set up all the [recommended Orcasound hardware and software](https://github.com/orcasound/orcanode/wiki/Current-hardware-software-solution#current-orcasound-solution-or-live-ocean-listening), including a high-endurance SD card with the `orcanode` software installed.
-2. Power up the node computer by attaching it via a live Power Over Ethernet (POE) cable
+2. Power up the node computer by attaching it via a live Power Over Ethernet (POE) cable.
 3. Use a pair of headphones to monitor the live audio signal (via the output jack on the Pisound DAC HAT) and do a "tap test" on the hydrophone(s) to ensure there is a mono or stereo signal and that the software is running locally (with LOOPBACK enabled).
-4. Follow the [general Orcasound trouble-shooting procedures](https://github.com/orcasound/orcanode/wiki/Administration-of-network-nodes#general-trouble-shooting-strategies-for-orcasound-nodes) to be sure the internet connection is working and the audio data are streaming to cloud-based storage.
+4. Follow the [general Orcasound trouble-shooting procedures](https://github.com/orcasound/orcanode/wiki/Administration-of-network-nodes#general-trouble-shooting-strategies-for-orcasound-nodes) to be sure the Internet connection is working and the audio data are streaming to cloud-based storage.
 5. Deploy the hydrophone!
 6. Do a "rock test" to ensure the hydrophone is still working and to measure end-to-end latency of the streaming system.
 7. Add the new node to the feed table for the live-listening web app via the `Create` button within the [orcasite admin UI](https://live.orcasound.net/admin?api=Radio&resource=Feed&table=&action_type=read&action=read). If you don't yet have an admin account, first [register](https://live.orcasound.net/register) and then request upgrade to administrator role via email to admin@orcasound.net ...
