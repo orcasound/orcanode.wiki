@@ -17,12 +17,11 @@ Across the network (now with 5 operational & 3 developmental nodes), this means 
 * Cetacean Research Technologies CRT-40P (previously by Joe Oslon in Seattle; now made in Golden, CO, by Adam Sniff)
 * HTI-99-MIN (made in Missouri)
 
-Typically, we order them with 20-60m cables and straight, low-profile 1/8" male jacks for the shoreside termination (easier to pass through intertidal protection and/or weatherproof enclosure glands. Ideally, any preamplifiers in these models is wired to accept 5.4 or 6.0V bias power which can be provided by the Pisound ADC (a Raspberry Pi HAT) with a simple soldering jumper job...
+Typically, we order them with 20-60m cables and straight, low-profile 1/8" male jacks for the shoreside termination (easier to pass through intertidal protection and/or weatherproof enclosure glands. A strong constraint leading us to these makes/models is that any preamplifiers need to provide adequate sensitivity with the 5.4 or 6.0V bias power that can be provided by the Pisound ADC (a Raspberry Pi HAT) with a simple soldering jumper job... A secondary, weaker constraint is seeking elements with flatter frequency response -- mainly to open the door to more accurate noise monitoring (at least relative metrics for the frequency bands used for orca signals).
 
-We have briefly explored other single board computers, but have standardized and field tested mostly just the Raspberry Pi (first the 3b+, now  all nodes run on 4s). Thus far, we've avoided the Rpi 5 due to the increased cost and processing power that far exceeds our current ADC and audio streaming needs, but that could change if we start doing more edge computing. We are transitioning to higher-endurance SD cards having learned that i/o speed is not our primary criterion any longer.
+We have briefly explored other single board computers, but have mostly standardized on and field tested the Raspberry Pi (first the 3b+, now  all nodes run on 4s). They are remarkably robust, even with minimal protection in a $20 waterproof enclosueThus far, we've avoided the Rpi 5 due to the increased cost and processing power that far exceeds our current ADC and audio streaming needs, but that could change if we start doing more edge computing. We are transitioning to higher-endurance SD cards having learned that i/o speed is not our primary criterion any longer.
 
 The SD cards run Raspian operating system and the orcanode open source code (which uses ffmpeg for the ADC process and a custom script for uploading the audio chunks to an S3 data bucket that is sponsored by Amazon (free storage and egress). The containerized software manages the data streaming so that (ideally) no data accumulates locally at the hydrophone node; instead, all is queued and uploaded to optimize real time playback.
-
 
 ***State of the art (5/9/2023):***
 
