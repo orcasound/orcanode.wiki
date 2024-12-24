@@ -1,6 +1,6 @@
 # Current Orcasound solution for live ocean listening
 
-*** December, 2024 update *** 
+***December, 2024 update:*** 
 
 _For our colleagues at OrcaLab, across the BC Hydrophone Network, at DFO, and beyond_
 
