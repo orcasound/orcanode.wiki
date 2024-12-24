@@ -253,9 +253,7 @@ Building an OrcaNode on a Raspberry Pi
 
 10. sudo reboot
 
-11. # check version with
-
-docker version
+11. check version with `docker version`
 
 12. sudo apt install python3-pip -y
 
