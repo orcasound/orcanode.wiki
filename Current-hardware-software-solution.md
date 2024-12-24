@@ -15,7 +15,7 @@ Across the network (now with 5 operational & 3 developmental nodes), this means 
 * Labcore40 (made by Lon Brocklehurst in Olympia, WA), including in 2024 a custom dual-element binaural array using a single cable.
 * Aquarian AS-1 (made in Anacortes, WA), most recently a 60m version made to order in <2 weeks for Val.
 * Cetacean Research Technologies CRT-40P (previously by Joe Oslon in Seattle; now made in Golden, CO, by Adam Sniff)
-* HTI-99-MIN (made in Missouri)
+* HTI-96-MIN (made in Missouri)
 
 Typically, we order them with 20-60m cables and straight, low-profile 1/8" male jacks for the shoreside termination (easier to pass through intertidal protection and/or weatherproof enclosure glands. A strong constraint leading us to these makes/models is that any preamplifiers need to provide adequate sensitivity with the 5.4 or 6.0V bias power that can be provided by the Pisound ADC (a Raspberry Pi HAT) with a simple soldering jumper job... A secondary, weaker constraint is seeking elements with flatter frequency response -- mainly to open the door to more accurate noise monitoring (at least relative metrics for the frequency bands used for orca signals).
 
