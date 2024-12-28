@@ -7,8 +7,8 @@ _For our colleagues at OrcaLab, across the BC Hydrophone Network, at DFO, and be
 As 2025 begins, Orcasound continues to optimize our hardware and software for:
 
 1. end-to-end performance of real time streaming of audio data (not video, yet), from a single board computer to a web app that "just works" on any combination of OS, device, and browser.
-2. detection of "interesting" signals by humans and/or machines (definition of bouts, ideally with some initial strong labels)
-3. minimal cost of the underwater and on-land infrastructure (hydrophones, cables to shore, ADC computer systems, and cloud-based storage and analysis) to facilitate future scaling across the SRKW range. 
+2. detection of "interesting" signals by humans and/or machines (definition of bouts, ideally with NIST-synchronized FaceTime stamps and some initial strong labels)
+3. minimal cost (<US$1,000 total) of the underwater and on-land infrastructure (hydrophones, cables to shore, ADC computer systems, and cloud-based storage and analysis) to facilitate future scaling across the SRKW range. 
 
 Across the network (now with 5 operational & 3 developmental nodes), this means we usually deploy at least one -- but ideally 2 -- low-cost hydrophones as close to shore as possible to minimize cable costs. One is enough for detection detection, but 2 is good for redundancy -- and also opens the door to a 2025 stretch goal: real time bearing computation. Most recently, we've been experimenting with these hydrophones makes/models -- each in the $300-$500/element range (with 10m cable): 
 
