@@ -35,3 +35,7 @@ Here's how Dave Bain provided a saltwater ground the the Raspberry Pi + Pisound 
 
 Note the yellow jumper cable connecting the white saltwater ground with the shield of the bare 1/4 plug inserted into the Pisound headphone jack.
 
+## Trevor's anti-chewing PVC trick
+
+White PVC compression fitting ($9 at Home Depot) has an inner diameter that just fits a Labcore40 hydrophone.
+
