@@ -178,6 +178,12 @@ It may also be informative to remotely monitor the container processes, e.g. wit
 
 ```docker exec -it orcanode_streaming_1 /bin/bash```
 
+If you find that audio data is successfully streaming to the cloud-based storage, but that there is no amplitude signal in the files (e.g. the orcasite player sounds like silence), you should double-check that the `.env` file is pointing ffmpeg to the right audio device name. As of early 2025, for a node using the Pisound HAT for ADC, it should read:
+
+`AUDIO_HW_ID=pisound` 
+
+
+
 
 
 
