@@ -31,7 +31,7 @@ This section includes step-by-step guides to adding a hydrophone node (live audi
 4. Enter the `pi` user password for that node
 5. As user `pi` change to the home directory: `/home/pi` with the command `cd ~` or `cd /home/pi`
 6. Change to the `orcanode` directory that holds the Orcasound streaming code (`~/orcanode` or `~/orcanode/node`)
-7. Edit the `.env` file (e.g. with `vi` or `nano`)
+7. Edit the `.env` file (e.g. with `vi` or `nano`) with reference to the [orcanode .env file setup guidance](https://github.com/orcasound/orcanode/wiki/Current-hardware-software-solution#finish-by-setting-environmental-variables--remote-access-software)
 8. If you want new settings to take effect immediately (as opposed to upon the next scheduled container restart), try these commands:
 
 `docker-compose down`
