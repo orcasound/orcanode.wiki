@@ -8,6 +8,12 @@
 * [CRT-hydrophone-specs.pdf](https://github.com/orcasound/orcanode/files/8775402/CRT-hydrophone-specs.pdf) (CR1-3; C57; C305; C75; specs, not calibration curves)
 * [SQ26-08](https://www.cetaceanresearch.com/hydrophones/sq26-08-hydrophone/index.html) response curve:
 <img width="761" alt="CRT_sq26-08_cal-curve" src="https://user-images.githubusercontent.com/14044595/218561086-f04a0d11-bc73-4c28-ad67-1c6a06c4b16b.png">
+* [CRT 40P (2025)]()
+
+## Aquarian
+* [A5](https://www.aquarianaudio.com/a5-hydrophone.html)
+* Val's response curve (for model 9, i.e. A5M9?):
+![Screenshot 2025-04-02 at 12 08 06 PM](https://github.com/user-attachments/assets/674c1af0-415a-4056-ad31-90826ab0e1b1)
 
 
 ## HTI-99-HF
