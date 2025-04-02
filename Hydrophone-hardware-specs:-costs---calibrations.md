@@ -1,6 +1,6 @@
 # Recent estimates of costs for hydrophones, cable, and other hardware
 
-* [Google Sheet for sharing hydrophone hardware costs](https://docs.google.com/spreadsheets/d/1yRxvllcRFqCD2XoBE96YamPgboD5sRBOzdUdtEHt2kk/edit#gid=0) (estimates and actual costs with tax/shipping/etc)
+* [Google Sheet for sharing hydrophone hardware costs](https://docs.google.com/spreadsheets/d/1yRxvllcRFqCD2XoBE96YamPgboD5sRBOzdUdtEHt2kk/edit#gid=0) (estimates and actual costs with tax/shipping/etc; also known as "THE MATRIX")
 
 # Calibration curves for Orcasound hydrophones
 
