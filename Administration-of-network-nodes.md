@@ -103,15 +103,16 @@ If a node is offline, then either the node computer (e.g. Raspberry Pi) has lost
 
 <img width="1316" alt="Screenshot 2024-04-09 at 2 54 45 PM" src="https://github.com/orcasound/orcanode/assets/14044595/9c14097b-6235-4da6-9544-7f3cdc7874af">
 
-3. ***If you don't have Dataplicity admin access***, there are a few ways you can assess whether audio data are making it to the Amazon S3 streaming data bucket and/or your browser:
+3. ***If you don't have Dataplicity admin access***, there are a few other ways you can assess whether audio data are making it to the sponsored Amazon S3 streaming data bucket and/or your browser:
 
 * Look at the timestamp of the `latest.txt` file in the S3 bucket for Orcasound streamed data via the Quilt file viewer:
-   * [Orcasound Lab](https://open.quiltdata.com/b/streaming-orcasound-net/tree/rpi_orcasound_lab/)
-   * [North San Juan Channel](https://open.quiltdata.com/b/streaming-orcasound-net/tree/rpi_north_sjc/)
-   * [Port Townsend](https://open.quiltdata.com/b/streaming-orcasound-net/tree/rpi_port_townsend/)
-   * [Bush Point](https://open.quiltdata.com/b/streaming-orcasound-net/tree/rpi_bush_point/)
-   * [Sunset Bay](https://open.quiltdata.com/b/streaming-orcasound-net/tree/rpi_sunset_bay/)
-   * [Point Robinson](https://open.quiltdata.com/b/streaming-orcasound-net/tree/rpi_point_robinson/)
+   * [Orcasound Lab](https://open.quiltdata.com/b/audio-orcasound-net/tree/rpi_orcasound_lab/)
+   * [North San Juan Channel](https://open.quiltdata.com/b/audio-orcasound-net/tree/rpi_north_sjc/)
+   * [Port Townsend](https://open.quiltdata.com/b/audio-orcasound-net/tree/rpi_port_townsend/)
+                     https://open.quiltdata.com/b/audio-orcasound-net/tree/rpi_port_townsend
+   * [Bush Point](https://open.quiltdata.com/b/audio-orcasound-net/tree/rpi_bush_point/)
+   * [Sunset Bay](https://open.quiltdata.com/b/audio-orcasound-net/tree/rpi_sunset_bay/)
+   * [Point Robinson](https://open.quiltdata.com/b/audio-orcasound-net/tree/rpi_point_robinson/)
 
 It should look something like this, with the timestamp in the lower right part of your browser:
 
@@ -123,11 +124,11 @@ If it is not within 24 hours of the current time, then the node is offline, so *
 
 <img width="411" alt="Screen Shot 2022-11-10 at 3 21 43 PM" src="https://user-images.githubusercontent.com/14044595/201227430-6228374c-f4b2-4c36-848c-5cf7ad61b1a8.png">
 
-Then navigate to the `hls` folder for the node of interest within the streaming bucket and paste/enter the epoch datetime into the search filter. This should list the S3 object named in the `latest.txt` file which you can then select to see the latest manifest file (the one named `live.m3u8`). The UI should look something like this:
+Then navigate to the `hls` folder for the node of interest within the streaming bucket and paste/enter the epoch datetime into the search filter. This should list the S3 sub-directory object specified in the `latest.txt` file, which you can then select to see the latest manifest file (the one named `live.m3u8`). The sub-directory listing should look something like this:
 
 <img width="440" alt="Screen Shot 2022-11-10 at 3 25 46 PM" src="https://user-images.githubusercontent.com/14044595/201227444-3c1287f4-a95b-416d-93dc-175915b35b40.png">
 
-The date and time for the manifest file should be less than 1-2 minutes old if the node is live streaming successfully. Here is an example from 11/10/2022 that suggests the Bush Point node is still offline and most recently succeeded in updating the manifest file about 2 days ago, on 11/8/2022:
+The date and time for the manifest file should be less than 1-2 minutes old if the node is live-streaming successfully. Here is an example from 11/10/2022 that suggests the Bush Point node is still offline; the latest update of the manifest file was about 2 days ago, on 11/8/2022!
 
 <img width="489" alt="Screen Shot 2022-11-10 at 3 26 11 PM" src="https://user-images.githubusercontent.com/14044595/201227455-eb7f7c67-0896-421e-a710-4c74ee97d9a7.png">
 
