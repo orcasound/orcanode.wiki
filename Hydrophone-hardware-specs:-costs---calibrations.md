@@ -4,12 +4,7 @@
 
 # Calibration curves for Orcasound hydrophones
 
-## CRT
-
-* [CRT-hydrophone-specs.pdf](https://github.com/orcasound/orcanode/files/8775402/CRT-hydrophone-specs.pdf) (CR1-3; C57; C305; C75; specs, not calibration curves)
-
-* [SQ26-08](https://www.cetaceanresearch.com/hydrophones/sq26-08-hydrophone/index.html) response curve:
-<img width="600" alt="CRT_SQ26-08_cal-curve" src="https://user-images.githubusercontent.com/14044595/218561086-f04a0d11-bc73-4c28-ad67-1c6a06c4b16b.png">
+## CRT = Cetacean Research Technology
 
 * CRT 40P (2025): 
 
@@ -17,6 +12,10 @@
 
 <img width="600" alt="CRT_40P_noise-curve" src="https://github.com/user-attachments/assets/94731460-7c7a-49a2-af69-b88676ff1c60">
 
+* [SQ26-08](https://www.cetaceanresearch.com/hydrophones/sq26-08-hydrophone/index.html) response curve:
+<img width="600" alt="CRT_SQ26-08_cal-curve" src="https://user-images.githubusercontent.com/14044595/218561086-f04a0d11-bc73-4c28-ad67-1c6a06c4b16b.png">
+
+* [CRT-hydrophone-specs.pdf](https://github.com/orcasound/orcanode/files/8775402/CRT-hydrophone-specs.pdf) (CR1-3; C57; C305; C75; specs, not calibration curves)
 
 ## Aquarian
 * [A5](https://www.aquarianaudio.com/a5-hydrophone.html)
