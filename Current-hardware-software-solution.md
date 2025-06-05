@@ -12,10 +12,10 @@ As 2025 begins, Orcasound continues to optimize our hardware and software for:
 
 Across the network (now with 5 operational & 3 developmental nodes), this means we usually deploy at least one -- but ideally 2 -- low-cost hydrophones as close to shore as possible to minimize cable costs. One is enough for detection detection, but 2 is good for redundancy -- and also opens the door to a 2025 stretch goal: real time bearing computation. Most recently, we've been experimenting with these hydrophones makes/models -- each in the $300-$500/element range (with 10m cable): 
 
-* Labcore40 (made by Lon Brocklehurst in Olympia, WA), including in 2024 a custom dual-element binaural array using a single cable.
-* Aquarian AS-1 (made in Anacortes, WA), most recently a 60m version made to order in <2 weeks for Val.
-* Cetacean Research Technologies CRT-40P (previously by Joe Oslon in Seattle; now made in Golden, CO, by Adam Sniff)
-* HTI-96-MIN (made in Missouri)
+* Labcore40 (made by [Lon Brocklehurst](https://www.linkedin.com/in/lon-a-brocklehurst-3275183b/) in Tumwater, WA), including in 2024 a custom dual-element binaural array using a single cable.
+* [Aquarian Audio AS-1](aquarianaudio.com) (made in Anacortes, WA, by Robb Nichols), most recently a 60m version made to order in <2 weeks for Val.
+* [Cetacean Research Technologies](https://www.cetaceanresearch.com/) CRT-40P (previously by Joe Oslon in Seattle; now made in Golden, CO, by Adam Sniff)
+* [High Tech Inc.](https://www.hightechincusa.com/products/hydrophones/) HTI-96-MIN (made in Missouri)
 
 Typically, we order them with 20-60m cables and straight, low-profile 1/8" male jacks for the shoreside termination (easier to pass through intertidal protection and/or weatherproof enclosure glands. A strong constraint leading us to these makes/models is that any preamplifiers need to provide adequate sensitivity with the 5.4 or 6.0V bias power that can be provided by the Pisound ADC (a Raspberry Pi HAT) with a simple [soldering jumper job](https://community.blokas.io/t/soldering-the-5v-bias-jumpers/308/11)... A secondary, weaker constraint is seeking elements with flatter frequency response -- mainly to open the door to more accurate noise monitoring (at least relative metrics for the frequency bands used for orca signals).
 
