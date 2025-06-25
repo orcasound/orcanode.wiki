@@ -24,7 +24,7 @@
 ## Instructions
 1. Cut rebar to the lengths needed.
 
-![Cutting rebar](../images/binaural-stand-construction-1.jpg)
+![Cutting rebar](images/binaural-stand-construction-1.jpg)
 
 2. Drill holes for rebar (tripod-like legs – one centered on one end, and 2 angled on the other end).
 
