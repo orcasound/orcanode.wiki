@@ -3,9 +3,9 @@
 
 ## Supplies Needed
 * Rebar – cut to size
-** 3 leg pieces (2-3 feet long)
-** 2 end pieces (6-8 inches long) hydrophone mounts
-** 2 top pieces for alternate hydrophone mounting (1 foot long)
+  * 3 leg pieces (2-3 feet long)
+  * 2 end pieces (6-8 inches long) hydrophone mounts
+  * 2 top pieces for alternate hydrophone mounting (1 foot long)
 * 4” diameter pipe (5 foot long)
 * Bag of quick set concrete
 * 2 foam circles – cut to fit inside ends of pipe 
