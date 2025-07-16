@@ -116,7 +116,7 @@ If a node is offline, then either the node computer (e.g. Raspberry Pi) has lost
 
 It should look something like this, with the timestamp in the lower right part of your browser:
 
-<img width="1279" alt="Screen Shot 2022-11-16 at 9 44 36 AM" src="https://user-images.githubusercontent.com/14044595/202571675-ad94ce6b-c87e-4dcb-968a-3b15572942b1.png">
+![Screenshot 2025-07-16 at 11 35 28 AM](https://github.com/user-attachments/assets/6b7b5812-4fa0-4065-ac24-42b918b6fb27)
 
 If it is not within 24 hours of the current time, then the node is offline, so *the player may loop in your browser*. (In version 3 of the live-listening app we are trying to remove/reduce this behavior, but some devices/browsers/caches remain susceptible.)
 
