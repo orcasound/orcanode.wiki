@@ -112,7 +112,7 @@ If a node is offline, then either the node computer (e.g., Raspberry Pi) has los
 
 ### Step 1: Check node status
 
-1. As of mid-2024 you can check on your node via the [Orcasound network status dashboard](https://orcanodemonitor.azurewebsites.net/) built by David Thaler.
+1. As of mid-2024 you can check on your node via the [Orcasound network status dashboard](https://orcanodemonitor.azurewebsites.net/) built by David Thaler.  Any cells that are red indicate a problem and can be clicked on for more information.  The "Up%" column in particular shows the uptime across the past week, and clicking on it will show the relevant set of events for the recent past.
 
 2. ***If you are an Orcasound administrator***, check to see if the node is online via [Dataplicity.com](https://www.dataplicity.com/app/). If it's offline, then the device on Dataplicity will be shown in red and remote access will not be possible:
 
