@@ -89,11 +89,11 @@ htop
 
 # Troubleshooting deployed hydrophone nodes
 
-## General trouble-shooting strategies for Orcasound nodes
+## General troubleshooting strategies for Orcasound nodes
 
 About once a week, it's good to do verify that all nodes are still online and streaming live audio data from the hydrophone through cloud storage to the web-based player. Below are steps to conduct that weekly check and fix things when they break. 
 
-If a node is offline, then either the node computer (e.g. Raspberry Pi) has lost power or its internet connection. Power issues can arise if the whole site loses power, the battery backup fails, or the power over ethernet (POE) system fails. Internet can be lost if there's a WAN outage, the local router loses power, or there's a break in the ethernet connection. Finally, if you have power and ethernet, then you may need to login remotely to troubleshoot the streaming computer itself (e.g. the Raspberry Pi could have had an SD card failure that prevents the Dataplicity software from running).
+If a node is offline, then either the node computer (e.g., Raspberry Pi) has lost power or its Internet connection. Power issues can arise if the whole site loses power, the battery backup fails, or the power over ethernet (POE) system fails. Internet can be lost if there's a WAN outage, the local router loses power, or there's a break in the ethernet connection. Finally, if you have power and ethernet, then you may need to login remotely to troubleshoot the streaming computer itself (e.g., the Raspberry Pi could have had an SD card failure that prevents the Dataplicity software from running).
 
 ### Step 1: Check node status
 
@@ -164,9 +164,9 @@ Both procedures require you to be an Orcasound administrator. If you are not one
 
 1. Access the node remotely via [Dataplicity.com](https://www.dataplicity.com/app/) (admin login required). If node is online, then the device on Dataplicity will be shown in green.
 
-2. Click the button with three dots to the right of the node to see more options.
+2. Click the button with three dots to the right of the node to see more options. <img width="74" height="84" alt="DataplicityMoreOptionsIcon" src="https://github.com/user-attachments/assets/1741dee3-373b-4f19-bd68-f49aba4c963a" />
 
-3. Click the button with circular arrows to restart the node.
+3. Click the button with circular arrows to restart the node. <img width="70" height="82" alt="DataplicityRestartNodeIcon" src="https://github.com/user-attachments/assets/b636c319-5da4-40da-8b61-38829629d45e" />
 
 ### Step 3b: Login remotely to restart the streaming container
 
@@ -194,9 +194,3 @@ It may also be informative to remotely monitor the container processes, e.g. wit
 If you find that audio data is successfully streaming to the cloud-based storage, but that there is no amplitude signal in the files (e.g. the orcasite player sounds like silence), you should double-check that the `.env` file is pointing ffmpeg to the right audio device name. You can use the `arecord -l` command to list the current audio devices. As of early 2025, for a node using the Pisound HAT for ADC, the `AUDIO_HW_ID` environmental variable line in the `.env` file should read:
 
 `AUDIO_HW_ID=pisound` 
-
-
-
-
-
-
