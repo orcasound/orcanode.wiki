@@ -114,11 +114,11 @@ If a node is offline, then either the node computer (e.g., Raspberry Pi) has los
 
 1. As of mid-2024 you can check on your node via the [Orcasound network status dashboard](https://orcanodemonitor.azurewebsites.net/) built by David Thaler.  Any cells that are red indicate a problem and can be clicked on for more information.  The "Up%" column in particular shows the uptime across the past week, and clicking on it will show the relevant set of events for the recent past.
 
-2. If the network status dashboard shows the Dataplicity status as "Offline" (red), remote access will not be possible and logging onto [Dataplicity.com](https://www.dataplicity.com/app/) will also show it as offline.  In this case, jump to Step 2: Resolve power & Internet issues.
+2. If the network status dashboard shows the Dataplicity status as "Offline" (red), remote access will not be possible and logging onto [Dataplicity.com](https://www.dataplicity.com/app/) will also show it as offline.  In this case, jump to [Step 2: Resolve power & Internet issues](#step-2-resolve-power--internet-issues).
 
 <img width="1316" alt="Screenshot 2024-04-09 at 2 54 45 PM" src="https://github.com/orcasound/orcanode/assets/14044595/9c14097b-6235-4da6-9544-7f3cdc7874af">
 
-3. If the network status dashboard shows the Dataplicity status as "Online" (green) but the "S3 Stream" status is Offline or Absent, jump to Step 3: Remotely restart the streaming. If needed, you can manually verify whether audio data are making it to the sponsored Amazon S3 streaming data bucket as follows:
+3. If the network status dashboard shows the Dataplicity status as "Online" (green) but the "S3 Stream" status is Offline or Absent, jump to [Step 3: Remotely restart the streaming](#step-3-remotely-restart-the-streaming). If needed, you can manually verify whether audio data are making it to the sponsored Amazon S3 streaming data bucket as follows:
 
 * Look at the timestamp of the `latest.txt` file in the S3 bucket for Orcasound streamed data via the Quilt file viewer:
    * [Orcasound Lab](https://open.quiltdata.com/b/audio-orcasound-net/tree/rpi_orcasound_lab/)
