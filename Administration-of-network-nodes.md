@@ -171,9 +171,9 @@ Here is a photo of a UPS and POE injector in working condition:
 
 ### Step 3: Remotely restart the streaming
 
-There are two ways to do this.  The easier one (3a) is to simply restart the Raspberri Pi.  The more complex one is to restart the streaming container without restarting the Raspberry Pi.
+There are two ways to do this.  The easier one (3a) is to simply restart the Raspberri Pi.  The more complex one (3b) is to restart the streaming container without restarting the Raspberry Pi.
 
-Both procedures require you to be an Orcasound administrator. If you are not one and would like to be, please contact admin@orcasound.net 
+Both procedures require you to be an Orcasound administrator. If you are not one and would like to be, please contact admin@orcasound.net .
 
 ### Step 3a: Restart the Raspberry Pi
 
@@ -209,3 +209,13 @@ It may also be informative to remotely monitor the container processes, e.g. wit
 If you find that audio data is successfully streaming to the cloud-based storage, but that there is no amplitude signal in the files (e.g. the orcasite player sounds like silence), you should double-check that the `.env` file is pointing ffmpeg to the right audio device name. You can use the `arecord -l` command to list the current audio devices. As of early 2025, for a node using the Pisound HAT for ADC, the `AUDIO_HW_ID` environmental variable line in the `.env` file should read:
 
 `AUDIO_HW_ID=pisound` 
+
+### Step 4: Check the Mezmo logs
+
+If restarting the node does not work, check the Mezmo logs for more information on what is going on.
+
+1. Go to the [Orcanode Monitor dashboard](https://orcanodemonitor2.azurewebsites.net/)
+
+2. Click on the "Logging" cell in the table for the node in question.  If the cell is red ("Offline"), logging to Mezmo is currently down, and the Raspberry Pi may need to be restarted (see [Step 3a: Restart the Raspberry Pi](#step-3a-restart-the-raspberry-pi).
+
+3. Look through the logs in the scrolling window for lines with a red "err".
