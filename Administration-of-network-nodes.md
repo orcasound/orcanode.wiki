@@ -154,9 +154,21 @@ Here is a photo of a UPS and POE injector in working condition:
 
 7. *Is the Pisound HAT recognized as an audio device?* It is rare, but sometimes a Raspberry Pi will boot up, but not find an otherwise functional Pisound ADC. To double-check the Pisound board has been noticed by the Raspberry Pi, you can watch during bootup for a double red LED flash (adjacent to the XLR jacks) and/or run this command once you are logged in remotely as user `pi` (see next Step): `arecord -L` which should list about 5 entries related to the `pisound` audio device.
 
-### Step 3: Login remotely to restart the streaming container
+### Step 3: Remotely restart the streaming
 
-This procedure requires you to be an Orcasound administrator. If you are not one and would like to be, please contact admin@orcasound.net 
+There are two ways to do this.  The easier one (3a) is to simply restart the Raspberri Pi.  The more complex one is to restart the streaming container without restarting the Raspberry Pi.
+
+Both procedures require you to be an Orcasound administrator. If you are not one and would like to be, please contact admin@orcasound.net 
+
+### Step 3a: Restart the Raspberry Pi
+
+1. Access the node remotely via [Dataplicity.com](https://www.dataplicity.com/app/) (admin login required). If node is online, then the device on Dataplicity will be shown in green.
+
+2. Click the button with three dots to the right of the node to see more options.
+
+3. Click the button with circular arrows to restart the node.
+
+### Step 3b: Login remotely to restart the streaming container
 
 1. Access the node remotely via [Dataplicity.com](https://www.dataplicity.com/app/) (admin login required). If node is  online, then the device on Dataplicity will be shown in green. Select it to enter a remote terminal. 
 
