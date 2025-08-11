@@ -89,6 +89,21 @@ htop
 
 # Troubleshooting deployed hydrophone nodes
 
+## Subscribing to hardware issue notifications
+
+The [Orcanode Monitor](https://orcanodemonitor.azurewebsites.net/) continually monitors the health of each Orcasound node and sends notifications about potential hardware issues. Maintainers for each node can subscribe to notifications about nodes they maintain, as follows.
+
+To get email notifications:
+
+1. Go to the [Bot Notifications Zulip channel](https://orcasound.zulipchat.com/#narrow/channel/437061-bot-notifications).
+
+2. In the Channels list at bottom left, click on the topic for the node of interest (e.g., "Orcanode Monitor: Orcasound Lab").
+
+3. In the orange topic header on the right, click on the bell icon, and select "Follow". <img width="45" height="41" alt="ZulipBell" src="https://github.com/user-attachments/assets/980d72d6-6b91-49d5-85f1-0e43411ea35b" />
+
+To request changes in which events result in posts into the Zulip channel, contact Dave Thaler.  Similarly, to get notifications
+via alternate channels, such as SMS messages, contact Dave Thaler.
+
 ## General troubleshooting strategies for Orcasound nodes
 
 About once a week, it's good to do verify that all nodes are still online and streaming live audio data from the hydrophone through cloud storage to the web-based player. Below are steps to conduct that weekly check and fix things when they break. 
