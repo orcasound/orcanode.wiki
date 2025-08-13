@@ -175,7 +175,7 @@ There are two ways to do this.  The easier one (3a) is to simply restart the Ras
 
 Both procedures require you to be an Orcasound administrator. If you are not one and would like to be, please contact admin@orcasound.net .
 
-### Step 3a: Restart the Raspberry Pi
+#### Step 3a: Restart the Raspberry Pi
 
 1. Access the node remotely via [Dataplicity.com](https://www.dataplicity.com/app/) (admin login required). If node is online, then the device on Dataplicity will be shown in green.
 
@@ -183,7 +183,7 @@ Both procedures require you to be an Orcasound administrator. If you are not one
 
 3. Click the button with circular arrows to restart the node. <img width="70" height="82" alt="DataplicityRestartNodeIcon" src="https://github.com/user-attachments/assets/b636c319-5da4-40da-8b61-38829629d45e" />
 
-### Step 3b: Login remotely to restart the streaming container
+#### Step 3b: Login remotely to restart the streaming container
 
 1. Access the node remotely via [Dataplicity.com](https://www.dataplicity.com/app/) (admin login required). If node is  online, then the device on Dataplicity will be shown in green. Select it to enter a remote terminal. 
 
@@ -204,7 +204,7 @@ and wait ~15 seconds for completion.
 
 It may also be informative to remotely monitor the container processes, e.g. with the ‘htop’ command filtered for ‘ffmpeg’ (for the ADC process generating audio files and manifests) or the phrase ‘upload’ (for the file transfers to the S3 data buckets). If you need to study files within the running container (e.g. watching what is getting written to the /tmp file or examine logs), try this docker syntax for getting a shell in a running container: 
 
-```docker exec -it orcanode_streaming_1 /bin/bash```
+`docker-compose exec streaming bash`
 
 If you find that audio data is successfully streaming to the cloud-based storage, but that there is no amplitude signal in the files (e.g. the orcasite player sounds like silence), you should double-check that the `.env` file is pointing ffmpeg to the right audio device name. You can use the `arecord -l` command to list the current audio devices. As of early 2025, for a node using the Pisound HAT for ADC, the `AUDIO_HW_ID` environmental variable line in the `.env` file should read:
 
