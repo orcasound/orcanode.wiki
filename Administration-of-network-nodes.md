@@ -124,7 +124,6 @@ If a node is offline, then either the node computer (e.g., Raspberry Pi) has los
    * [Orcasound Lab](https://open.quiltdata.com/b/audio-orcasound-net/tree/rpi_orcasound_lab/)
    * [North San Juan Channel](https://open.quiltdata.com/b/audio-orcasound-net/tree/rpi_north_sjc/)
    * [Port Townsend](https://open.quiltdata.com/b/audio-orcasound-net/tree/rpi_port_townsend/)
-                     https://open.quiltdata.com/b/audio-orcasound-net/tree/rpi_port_townsend
    * [Bush Point](https://open.quiltdata.com/b/audio-orcasound-net/tree/rpi_bush_point/)
    * [Sunset Bay](https://open.quiltdata.com/b/audio-orcasound-net/tree/rpi_sunset_bay/)
    * [Point Robinson](https://open.quiltdata.com/b/audio-orcasound-net/tree/rpi_point_robinson/)
