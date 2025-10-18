@@ -14,12 +14,14 @@ This section includes step-by-step guides to adding a hydrophone node (live audi
 2. Power up the node computer by attaching it via a live Power Over Ethernet (POE) cable.
 3. Use a pair of headphones to monitor the live audio signal (via the output jack on the Pisound DAC HAT) and do a "tap test" on the hydrophone(s) to ensure there is a mono or stereo signal and that the software is running locally (with LOOPBACK enabled).
 4. Follow the [general Orcasound trouble-shooting procedures](https://github.com/orcasound/orcanode/wiki/Administration-of-network-nodes#general-trouble-shooting-strategies-for-orcasound-nodes) to be sure the Internet connection is working and the audio data are streaming to cloud-based storage.
-5. Deploy the hydrophone!
-6. Do a "rock test" to ensure the hydrophone is still working and to measure end-to-end latency of the streaming system.
-7. Add the new node to the feed table for the live-listening web app via the `Create` button within the [orcasite admin UI](https://live.orcasound.net/admin?api=Radio&resource=Feed&table=&action_type=read&action=read). If you don't yet have an admin account, first [register](https://live.orcasound.net/register) and then request upgrade to administrator role via email to admin@orcasound.net ...
-8. Update the new feed page for the location with deployment details and a site photo.
-9. Add the new node to the OrcaHello AI pipeline (manually in 2024, possibly automated in 2025). See [Michelle's step-by-step guide to adding a node to the ML pipeline](https://github.com/orcasound/aifororcas-livesystem/issues/128#issuecomment-1663050076).
-10. Add a [Mezmo view](https://app.mezmo.com/313dbd82f3/logs/view) for viewing the logs.  One way to do this is by going to the [Orcanode Monitor dashboard](https://orcanodemonitor2.azurewebsites.net/), clicking on the Mezmo cell for the node that says "NoView" to bring up a view for that node, and then clicking Save.
+5. If you are deploying two hydrophones for stereo sound, [build a binaural stand](https://github.com/orcasound/orcanode/wiki/Binaural-Stand).
+6. Deploy the hydrophone!
+7. Do a "rock test" to ensure the hydrophone is still working and to measure end-to-end latency of the streaming system.
+8. Add the new node to the feed table for the live-listening web app via the `Create` button within the [orcasite admin UI](https://live.orcasound.net/admin?api=Radio&resource=Feed&table=&action_type=read&action=read). If you don't yet have an admin account, first [register](https://live.orcasound.net/register) and then request upgrade to administrator role via email to admin@orcasound.net ...
+9. Update the new feed page for the location with deployment details and a site photo.
+10. [Create a static map of the hydrophone location](https://github.com/orcasound/orcanode/wiki/Generating-a-static-map-image).
+11. Add the new node to the OrcaHello AI pipeline (manually in 2024, possibly automated in 2025). See [Michelle's step-by-step guide to adding a node to the ML pipeline](https://github.com/orcasound/aifororcas-livesystem/issues/128#issuecomment-1663050076).
+12. Add a [Mezmo view](https://app.mezmo.com/313dbd82f3/logs/view) for viewing the logs.  One way to do this is by going to the [Orcanode Monitor dashboard](https://orcanodemonitor2.azurewebsites.net/), clicking on the Mezmo cell for the node that says "NoView" to bring up a view for that node, and then clicking Save.
 
 ## Adjust settings on a remote node
 
