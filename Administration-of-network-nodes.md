@@ -11,7 +11,7 @@ This section includes step-by-step guides to adding a hydrophone node (live audi
 ## Set up a new node in the Orcasound hydrophone network
 
 1. Procure and set up all the [recommended Orcasound hardware and software](https://github.com/orcasound/orcanode/wiki/Current-hardware-software-solution#current-orcasound-solution-or-live-ocean-listening), including a high-endurance SD card with the `orcanode` software installed.
-2. Power up the node computer by attaching it via a live Power Over Ethernet (POE) cable.
+2. Power up the node computer, e.g., by attaching it via a live Power Over Ethernet (POE) cable, or by plugging it into a USB-C power adapter if WiFi will be used for connectivity.
 3. Use a pair of headphones to monitor the live audio signal (via the output jack on the Pisound DAC HAT) and do a "tap test" on the hydrophone(s) to ensure there is a mono or stereo signal and that the software is running locally (with LOOPBACK enabled).
 4. Follow the [general Orcasound trouble-shooting procedures](https://github.com/orcasound/orcanode/wiki/Administration-of-network-nodes#general-trouble-shooting-strategies-for-orcasound-nodes) to be sure the Internet connection is working and the audio data are streaming to cloud-based storage.
 5. If you are deploying two hydrophones for stereo sound, [build a binaural stand](https://github.com/orcasound/orcanode/wiki/Binaural-Stand).
