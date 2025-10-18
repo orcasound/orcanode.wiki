@@ -15,7 +15,7 @@ This section includes step-by-step guides to adding a hydrophone node (live audi
 3. Use a pair of headphones to monitor the live audio signal (via the output jack on the Pisound DAC HAT) and do a "tap test" on the hydrophone(s) to ensure there is a mono or stereo signal and that the software is running locally (with LOOPBACK enabled).
 4. Follow the [general Orcasound trouble-shooting procedures](https://github.com/orcasound/orcanode/wiki/Administration-of-network-nodes#general-trouble-shooting-strategies-for-orcasound-nodes) to be sure the Internet connection is working and the audio data are streaming to cloud-based storage.
 5. If you are deploying two hydrophones for stereo sound, [build a binaural stand](https://github.com/orcasound/orcanode/wiki/Binaural-Stand).
-6. Deploy the hydrophone!
+6. Deploy the hydrophone(s)!
 7. Do a "rock test" to ensure the hydrophone is still working and to measure end-to-end latency of the streaming system.
 8. Add the new node to the feed table for the live-listening web app via the `Create` button within the [orcasite admin UI](https://live.orcasound.net/admin?api=Radio&resource=Feed&table=&action_type=read&action=read). If you don't yet have an admin account, first [register](https://live.orcasound.net/register) and then request upgrade to administrator role via email to admin@orcasound.net ...
 9. Update the new feed page for the location with deployment details and a site photo.
