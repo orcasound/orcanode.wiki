@@ -88,6 +88,11 @@ htop
 ...
 ```
 
+## Upgrading the Dataplicity agent
+
+If the [Orcanode Monitor dashboard](https://orcanodemonitor.azurewebsites.net/) shows yellow in the "Agent Version" column, it means a new Dataplicity agent version is available and the node should be updated.
+
+Follow the [upgrade instructions](https://docs.dataplicity.com/docs/agent-upgrade-uninstall-data) to upgrade the agent software.
 
 # Troubleshooting deployed hydrophone nodes
 
