@@ -1,33 +1,29 @@
 # Current Orcasound solution for live ocean listening
 
-***December, 2024 update:*** 
+***January, 2026 update:*** 
 
-_For our colleagues at OrcaLab, across the BC Hydrophone Network, at DFO, and beyond_
+_For our colleagues in Canada (at OrcaLab, across the BC Hydrophone Network, at DFO), in Mexico & Costa Rica (where the humpbacks sing), and beyond_
 
-As 2025 begins, Orcasound continues to optimize our hardware and software for:
+As 2026 begins, Orcasound continues to optimize our hardware and software for:
 
-1. end-to-end performance of real time streaming of audio data (not video, yet), from a single board computer to a web app that "just works" on any combination of OS, device, and browser.
-2. detection of "interesting" signals by humans and/or machines (definition of bouts, ideally with NIST-synchronized FaceTime stamps and some initial strong labels)
-3. minimal cost (<US$1,000 total) of the underwater and on-land infrastructure (hydrophones, cables to shore, ADC computer systems, and cloud-based storage and analysis) to facilitate future scaling across the SRKW range. 
+1. end-to-end performance of real time streaming of audio data (not video, yet), from a single board computer to a free open source web app that "just works" on any combination of operating system, device, and browser.
+2. detection of "interesting" signals by humans and/or machines (definition of bouts, ideally with NIST-synchronized time stamps and some initial strong labels)
+3. minimal cost (<US$1,000 total) of the underwater and on-land infrastructure (hydrophones, cables, intertidal protection, ADC+computer systems, and cloud-based storage and analysis) to facilitate future scaling across the SRKW range. 
 
-Across the network (now with 5 operational & 3 developmental nodes), this means we usually deploy at least one -- but ideally 2 -- low-cost hydrophones as close to shore as possible to minimize cable costs. One is enough for detection detection, but 2 is good for redundancy -- and also opens the door to a 2025 stretch goal: real time bearing computation. Most recently, we've been experimenting with these hydrophones makes/models -- each in the $300-$500/element range (with 10m cable): 
+Across the network (now with 6 operational & 2 developmental nodes), we usually deploy at least one -- but ideally 2 -- low-cost hydrophones as close to shore as possible to minimize cable costs. One is enough for detection detection; but 2 is good for redundancy, and also opens the door to a 2026 goal: real time bearing computation. Most recently, we've been experimenting with these hydrophones makes/models -- each in the $300-$500/element range (with 10m cable): 
 
 * Labcore40 (made by [Lon Brocklehurst](https://www.linkedin.com/in/lon-a-brocklehurst-3275183b/) in Tumwater, WA), including in 2024 a custom dual-element binaural array using a single cable.
 * [Aquarian Audio AS-1](aquarianaudio.com) (made in Anacortes, WA, by Robb Nichols), most recently a 60m version made to order in <2 weeks for Val.
 * [Cetacean Research Technologies](https://www.cetaceanresearch.com/) CRT-40P (previously by Joe Oslon in Seattle; now made in Golden, CO, by Adam Sniff)
-* [High Tech Inc.](https://www.hightechincusa.com/products/hydrophones/) HTI-96-MIN (made in Missouri; email orders to Brian Spychalski ( President, 228-868-6632)
+* [High Tech Inc.](https://www.hightechincusa.com/products/hydrophones/) HTI-96-MIN (made in Missouri; email orders to Brian Spychalski at [High_techinc@bellsouth.net](mailto:High_techinc@bellsouth.net)
 
-[High_techinc@bellsouth.net](mailto:High_techinc@bellsouth.net)
+Typically, we order them with 20-60m cables and straight, low-profile 1/8" male jacks for the shoreside termination (which are easier to pass through intertidal protection and/or into weatherproof enclosures. A strong constraint leading us to these makes/models is that any preamplifiers need to provide adequate sensitivity with the 5.4 or 6.0V bias power that can be provided by the Pisound ADC (a Raspberry Pi HAT) with a simple [soldering jumper job](https://community.blokas.io/t/soldering-the-5v-bias-jumpers/308/11)... A secondary, weaker constraint is seeking elements with flatter frequency response -- mainly to open the door to more accurate noise monitoring (at least relative metrics for the frequency bands used for orca signals).
 
-[www.hightechincusa.com](http://www.hightechincusa.com/)
+We have briefly explored other single board computers, but have mostly standardized on and field tested the Raspberry Pi (first the 3b+; currently all nodes run on 4s). They are remarkably robust, even with minimal protection in a $20 waterproof enclosure. Thus far, we've avoided the Rpi 5 due to the increased cost and processing power that exceeds our current ADC and audio streaming needs, but that could change if we start doing more edge computing. We use high-endurance SD cards at all nodes, having learned that i/o speed is not our primary criterion.
 
-Typically, we order them with 20-60m cables and straight, low-profile 1/8" male jacks for the shoreside termination (easier to pass through intertidal protection and/or weatherproof enclosure glands. A strong constraint leading us to these makes/models is that any preamplifiers need to provide adequate sensitivity with the 5.4 or 6.0V bias power that can be provided by the Pisound ADC (a Raspberry Pi HAT) with a simple [soldering jumper job](https://community.blokas.io/t/soldering-the-5v-bias-jumpers/308/11)... A secondary, weaker constraint is seeking elements with flatter frequency response -- mainly to open the door to more accurate noise monitoring (at least relative metrics for the frequency bands used for orca signals).
+The SD cards run Raspian operating system and the orcanode open source code. Orcanode uses ffmpeg for the ADC process and a custom script for uploading the audio chunks to an S3 data bucket that is sponsored by Amazon (free storage and egress). The containerized software manages the data streaming so that (ideally) no data accumulates locally at the hydrophone node; instead, all is queued and uploaded to optimize near real time playback (currently with less than 60s latency).
 
-We have briefly explored other single board computers, but have mostly standardized on and field tested the Raspberry Pi (first the 3b+, now  all nodes run on 4s). They are remarkably robust, even with minimal protection in a $20 waterproof enclosueThus far, we've avoided the Rpi 5 due to the increased cost and processing power that far exceeds our current ADC and audio streaming needs, but that could change if we start doing more edge computing. We are transitioning to higher-endurance SD cards having learned that i/o speed is not our primary criterion any longer.
-
-The SD cards run Raspian operating system and the orcanode open source code (which uses ffmpeg for the ADC process and a custom script for uploading the audio chunks to an S3 data bucket that is sponsored by Amazon (free storage and egress). The containerized software manages the data streaming so that (ideally) no data accumulates locally at the hydrophone node; instead, all is queued and uploaded to optimize real time playback.
-
-***State of the art (5/9/2023):***
+***State of the art (5/9/2023 photo):***
 
 <img width="966" alt="Screenshot 2023-05-09 at 12 17 58 PM" src="https://github.com/orcasound/orcanode/assets/14044595/39b27396-845d-4334-925e-0968316297b5">
 
