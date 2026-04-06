@@ -225,3 +225,32 @@ If restarting the node does not work, check the Mezmo logs for more information 
 2. Click on the "Logging" cell in the table for the node in question.  If the cell is red ("Offline"), logging to Mezmo is currently down, and the Raspberry Pi may need to be restarted (see [Step 3a: Restart the Raspberry Pi](#step-3a-restart-the-raspberry-pi).
 
 3. Look through the logs in the scrolling window for lines with a red "err".
+
+If logging to Mezmo is still down even after restarting the node, but you can connect to the Raspberry Pi, check the Mezmo configuration as follows.
+
+1. Remotely connect to the Raspberry Pi (e.g., via Dataplicity).
+
+2. `su pi` and enter the password.
+
+3. `docker exec -it node_logspout_1 env | grep -i host` and verify the result shows the correct node name.  For example:
+
+```
+HOSTNAME=rpi_port_townsend
+SYSLOG_HOSTNAME=rpi_port_townsend
+```
+
+4. If it instead shows something else, such as:
+```
+HOSTNAME=9a8b3725a20e
+SYSLOG_HOSTNAME=
+```
+then fix it as follows.
+
+5. Verify that `~/orcanode/node/.env` contains the correct value for NODE_NAME.  For example, `NODE_NAME=rpi_port_townsend`
+
+6. Restart the container:
+```
+docker-compose down
+docker-compose up -d
+```
+You can now repeat step 3 to verify it has the correct name.  Once it does, logging should succeed.
