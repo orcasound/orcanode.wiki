@@ -198,7 +198,7 @@ SYSLOG_STRUCTURED_DATA='logdna@48950 key="313dbd82f35ccbe462e6e3483984f464" tag=
 
 7. Set up remote access
 
-As of fall 2023, we use Dataplicity, but we are studying swarm management tools like (Val investigating with Andreas in :
+As of fall 2023, we use Dataplicity, but we are studying swarm management tools like (Val investigating with Andreas):
 
 - https://www.balena.io/
 
