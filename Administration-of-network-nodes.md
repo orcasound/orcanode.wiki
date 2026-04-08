@@ -232,23 +232,25 @@ If logging to Mezmo is still down even after restarting the node, but you can co
 
 2. `su pi` and enter the password.
 
-3. `docker exec -it node_logspout_1 env | grep -i host` and verify the result shows the correct node name.  For example:
+3. Do `docker ps` to find the logging container name.  It may be `node_logspout_1` or `orcanode_logspout_1` for example.
+
+4. `docker exec -it node_logspout_1 env | grep -i host` (replacing the node name if needed) and verify the result shows the correct node name.  For example:
 
 ```
 HOSTNAME=rpi_port_townsend
 SYSLOG_HOSTNAME=rpi_port_townsend
 ```
 
-4. If it instead shows something else, such as:
+5. If it instead shows something else, such as:
 ```
 HOSTNAME=9a8b3725a20e
 SYSLOG_HOSTNAME=
 ```
 then fix it as follows.
 
-5. Verify that `~/orcanode/node/.env` contains the correct value for NODE_NAME.  For example, `NODE_NAME=rpi_port_townsend`
+6. Verify that `~/orcanode/node/.env` contains the correct value for NODE_NAME.  For example, `NODE_NAME=rpi_port_townsend`
 
-6. Restart the container:
+7. Restart the container:
 ```
 docker-compose down
 docker-compose up -d
