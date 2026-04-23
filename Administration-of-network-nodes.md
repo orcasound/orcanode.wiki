@@ -134,6 +134,7 @@ If a node is offline, then either the node computer (e.g., Raspberry Pi) has los
    * [Bush Point](https://open.quiltdata.com/b/audio-orcasound-net/tree/rpi_bush_point/)
    * [Sunset Bay](https://open.quiltdata.com/b/audio-orcasound-net/tree/rpi_sunset_bay/)
    * [Point Robinson](https://open.quiltdata.com/b/audio-orcasound-net/tree/rpi_point_robinson/)
+   * [MaST Center](https://open.quiltdata.com/b/audio-orcasound-net/tree/rpi_mast_center/)
 
 It should look something like this, with the timestamp in the lower right part of your browser:
 
